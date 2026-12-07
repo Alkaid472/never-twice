@@ -6,6 +6,8 @@ when one agent cracks a problem on Monday, every agent already knows the answer 
 
 Built for **ContextCon: Remember Everything** — Challenge 02, *Agentic support: Never Solve It Twice*.
 
+**Demo video (2:52):** https://youtu.be/A-Er3MdIfoU (also in [`docs/never-twice-demo.mp4`](docs/never-twice-demo.mp4))
+
 ## Results (Meko Cloud, free tier, 37 synthetic tickets)
 
 | | Baseline (no shared memory) | Meko shared memory | Change |
