@@ -1,0 +1,5525 @@
+{
+ "mode": "meko",
+ "finished_at": "2026-12-07 17:06:09 UTC",
+ "summary": {
+  "all": {
+   "tickets": 37,
+   "tool_steps": 128,
+   "llm_calls": 117,
+   "prompt_tokens": 220058,
+   "tokens_per_ticket": 5948,
+   "steps_per_ticket": 3.46,
+   "escalations": 1,
+   "verified": 37,
+   "reused": 27,
+   "failed_reuse": 0,
+   "rejected_candidates": 21
+  },
+  "first_time": {
+   "tickets": 10,
+   "tool_steps": 72,
+   "llm_calls": 63,
+   "prompt_tokens": 191544,
+   "tokens_per_ticket": 19154,
+   "steps_per_ticket": 7.2,
+   "escalations": 1,
+   "verified": 10,
+   "reused": 0,
+   "failed_reuse": 0,
+   "rejected_candidates": 19
+  },
+  "repeat": {
+   "tickets": 27,
+   "tool_steps": 56,
+   "llm_calls": 54,
+   "prompt_tokens": 28514,
+   "tokens_per_ticket": 1056,
+   "steps_per_ticket": 2.07,
+   "escalations": 0,
+   "verified": 27,
+   "reused": 27,
+   "failed_reuse": 0,
+   "rejected_candidates": 2
+  }
+ },
+ "tickets": [
+  {
+   "ticket": "T-001",
+   "issue": "sca_timeout",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 7,
+   "prompt_tokens": 20703,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "aecf23da1b8b41d3976c5fe1baaf075a",
+   "used_memory": null,
+   "search_ms": 1251,
+   "slice_tokens": 0,
+   "kb_hits": 0,
+   "memory_hits": 0,
+   "match_quality": "low",
+   "candidates": [],
+   "rejected_candidates": 0,
+   "verified_new": true,
+   "fix_code": "FIX-SCA-V2",
+   "message_id": null,
+   "wall_ms": 6998
+  },
+  {
+   "ticket": "T-002",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 15565,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "61b22c70972e43ba96e9bc5a9979c26f",
+   "used_memory": null,
+   "search_ms": 1558,
+   "slice_tokens": 209,
+   "kb_hits": 1,
+   "memory_hits": 1,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.258
+    ]
+   ],
+   "rejected_candidates": 1,
+   "verified_new": true,
+   "fix_code": "FIX-WH-SECRET",
+   "message_id": null,
+   "wall_ms": 7870
+  },
+  {
+   "ticket": "T-003",
+   "issue": "export_row_limit",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 5,
+   "prompt_tokens": 9633,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "c8e3e8800f2740c8b15e40d2d194eff2",
+   "used_memory": null,
+   "search_ms": 1320,
+   "slice_tokens": 276,
+   "kb_hits": 1,
+   "memory_hits": 2,
+   "match_quality": "mid",
+   "candidates": [],
+   "rejected_candidates": 0,
+   "verified_new": true,
+   "fix_code": "FIX-EXPORT-ASYNC",
+   "message_id": null,
+   "wall_ms": 7154
+  },
+  {
+   "ticket": "T-004",
+   "issue": "sca_timeout",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 829,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "18eab02453ad4eb78e845145675e42fb",
+   "used_memory": "a5f9c29a-eba0-4b4b-b4df-fd647dd53d0b",
+   "search_ms": 1474,
+   "slice_tokens": 338,
+   "kb_hits": 0,
+   "memory_hits": 3,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.61
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.358
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-SCA-V2",
+   "message_id": null,
+   "wall_ms": 2281
+  },
+  {
+   "ticket": "T-005",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 8,
+   "llm_calls": 7,
+   "prompt_tokens": 23626,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "221910aecb844d3b9c4e6c5c016345eb",
+   "used_memory": null,
+   "search_ms": 1309,
+   "slice_tokens": 375,
+   "kb_hits": 0,
+   "memory_hits": 4,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.288
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.27
+    ]
+   ],
+   "rejected_candidates": 2,
+   "verified_new": true,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN",
+   "message_id": null,
+   "wall_ms": 6934
+  },
+  {
+   "ticket": "T-006",
+   "issue": "invoice_currency",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 10730,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "fdd001bff29547c699d8bcb02c966227",
+   "used_memory": null,
+   "search_ms": 2044,
+   "slice_tokens": 480,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.271
+    ]
+   ],
+   "rejected_candidates": 1,
+   "verified_new": true,
+   "fix_code": "FIX-CUSTOMER-CURRENCY",
+   "message_id": null,
+   "wall_ms": 8385
+  },
+  {
+   "ticket": "T-007",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1288,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "07367775b4ba4781a4b1474edad1cd2a",
+   "used_memory": "ece579eb-d09b-4e95-a798-9ea715d2995b",
+   "search_ms": 1327,
+   "slice_tokens": 572,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-WH-SECRET",
+     0.536
+    ],
+    [
+     "FIX-SCA-V2",
+     0.281
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.257
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-WH-SECRET",
+   "message_id": null,
+   "wall_ms": 2139
+  },
+  {
+   "ticket": "T-008",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 7,
+   "llm_calls": 5,
+   "prompt_tokens": 11109,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "01d4f6e03abb48598c90a0f902270470",
+   "used_memory": null,
+   "search_ms": 1413,
+   "slice_tokens": 480,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-EXPORT-ASYNC",
+     0.282
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.258
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.257
+    ]
+   ],
+   "rejected_candidates": 3,
+   "verified_new": true,
+   "fix_code": "FIX-ROLL-KEY",
+   "message_id": null,
+   "wall_ms": 6848
+  },
+  {
+   "ticket": "T-009",
+   "issue": "export_row_limit",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 633,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "89524a21b5584c91bdf5dd4ed108ff40",
+   "used_memory": "09cc5a3a-0ea7-4b93-98a2-b262a58d3bce",
+   "search_ms": 1310,
+   "slice_tokens": 247,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-EXPORT-ASYNC",
+     0.475
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.322
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.311
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-EXPORT-ASYNC",
+   "message_id": null,
+   "wall_ms": 2214
+  },
+  {
+   "ticket": "T-010",
+   "issue": "sca_timeout",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1075,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "c5cff75074114f718e9a5d2458709db7",
+   "used_memory": "a5f9c29a-eba0-4b4b-b4df-fd647dd53d0b",
+   "search_ms": 1375,
+   "slice_tokens": 467,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.526
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.309
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.267
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.25
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-SCA-V2",
+   "message_id": null,
+   "wall_ms": 2190
+  },
+  {
+   "ticket": "T-011",
+   "issue": "apns_expired",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 8,
+   "llm_calls": 6,
+   "prompt_tokens": 17351,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "fd5dc764ea70476d9c1a9cec5142560e",
+   "used_memory": null,
+   "search_ms": 1545,
+   "slice_tokens": 535,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-WH-SECRET",
+     0.301
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.29
+    ],
+    [
+     "FIX-SCA-V2",
+     0.269
+    ]
+   ],
+   "rejected_candidates": 3,
+   "verified_new": true,
+   "fix_code": "FIX-APNS-P8",
+   "message_id": null,
+   "wall_ms": 7681
+  },
+  {
+   "ticket": "T-012",
+   "issue": "dst_report_hour",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "escalate",
+   "tool_steps": 11,
+   "llm_calls": 9,
+   "prompt_tokens": 40285,
+   "failed_reuse": 0,
+   "escalated": true,
+   "verified": true,
+   "conversation_id": "31bb831b315040f18b8cfc7a51fc1031",
+   "used_memory": null,
+   "search_ms": 1251,
+   "slice_tokens": 156,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.374
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.344
+    ],
+    [
+     "FIX-EXPORT-ASYNC",
+     0.332
+    ],
+    [
+     "FIX-ROLL-KEY",
+     0.332
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.316
+    ]
+   ],
+   "rejected_candidates": 3,
+   "fix_code": "FIX-TZ-IANA",
+   "message_id": null,
+   "wall_ms": 3542
+  },
+  {
+   "ticket": "T-013",
+   "issue": "webhook_raw_body",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 9,
+   "llm_calls": 7,
+   "prompt_tokens": 26201,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "3171f2b168b34d3f9f7a135b37a5a2a4",
+   "used_memory": null,
+   "search_ms": 1315,
+   "slice_tokens": 649,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-WH-SECRET",
+     0.549
+    ],
+    [
+     "FIX-APNS-P8",
+     0.319
+    ],
+    [
+     "FIX-SCA-V2",
+     0.313
+    ],
+    [
+     "FIX-ROLL-KEY",
+     0.286
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.28
+    ]
+   ],
+   "rejected_candidates": 3,
+   "verified_new": true,
+   "fix_code": "FIX-WH-RAWBODY",
+   "message_id": null,
+   "wall_ms": 14680
+  },
+  {
+   "ticket": "T-014",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1315,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "39226c73090d4428bee050f45faacaf8",
+   "used_memory": "25d8a2b5-377b-423f-a305-bb302efd9e9c",
+   "search_ms": 1626,
+   "slice_tokens": 594,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.572
+    ],
+    [
+     "FIX-SCA-V2",
+     0.283
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN",
+   "message_id": null,
+   "wall_ms": 2534
+  },
+  {
+   "ticket": "T-015",
+   "issue": "invoice_currency",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1078,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "9021aaf97ef04f9fbdd97e3b44988895",
+   "used_memory": "44784039-8cfa-4f06-9718-62159dc79ed1",
+   "search_ms": 1408,
+   "slice_tokens": 476,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.581
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.256
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-CUSTOMER-CURRENCY",
+   "message_id": null,
+   "wall_ms": 2308
+  },
+  {
+   "ticket": "T-016",
+   "issue": "sepa_refund_iban",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "investigate",
+   "tool_steps": 8,
+   "llm_calls": 6,
+   "prompt_tokens": 16341,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "d7985b75387b48e59482987b7beb6460",
+   "used_memory": null,
+   "search_ms": 2488,
+   "slice_tokens": 384,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.373
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.344
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.279
+    ]
+   ],
+   "rejected_candidates": 3,
+   "verified_new": true,
+   "fix_code": "FIX-SEPA-IBAN",
+   "message_id": null,
+   "wall_ms": 8204
+  },
+  {
+   "ticket": "T-017",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 864,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "77febdb113764542820e4e8f6eadf5c9",
+   "used_memory": "8a259527-b27d-4519-a9f0-5b7963f47f83",
+   "search_ms": 1891,
+   "slice_tokens": 363,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-ROLL-KEY",
+     0.523
+    ],
+    [
+     "FIX-EXPORT-ASYNC",
+     0.293
+    ],
+    [
+     "FIX-APNS-P8",
+     0.268
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.257
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-ROLL-KEY",
+   "message_id": null,
+   "wall_ms": 2827
+  },
+  {
+   "ticket": "T-018",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1514,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "3d74f662222b4de5acbd94608dc90676",
+   "used_memory": "ece579eb-d09b-4e95-a798-9ea715d2995b",
+   "search_ms": 1405,
+   "slice_tokens": 686,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-WH-SECRET",
+     0.567
+    ],
+    [
+     "FIX-WH-RAWBODY",
+     0.52
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.363
+    ],
+    [
+     "FIX-ROLL-KEY",
+     0.313
+    ],
+    [
+     "FIX-APNS-P8",
+     0.276
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-WH-SECRET",
+   "message_id": null,
+   "wall_ms": 2335
+  },
+  {
+   "ticket": "T-019",
+   "issue": "dst_report_hour",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 672,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "410c7fc1bfd5474a9ddff02ee077b92a",
+   "used_memory": "d7578ddd-f1c7-424e-801e-411411826063",
+   "search_ms": 1544,
+   "slice_tokens": 272,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-TZ-IANA",
+     0.596
+    ],
+    [
+     "FIX-APNS-P8",
+     0.254
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-TZ-IANA",
+   "message_id": null,
+   "wall_ms": 2382
+  },
+  {
+   "ticket": "T-020",
+   "issue": "export_row_limit",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 985,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "02a3c2c5d09048b78b1ed9a7873ec625",
+   "used_memory": "09cc5a3a-0ea7-4b93-98a2-b262a58d3bce",
+   "search_ms": 1284,
+   "slice_tokens": 421,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-EXPORT-ASYNC",
+     0.58
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.272
+    ],
+    [
+     "FIX-ROLL-KEY",
+     0.259
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-EXPORT-ASYNC",
+   "message_id": null,
+   "wall_ms": 2193
+  },
+  {
+   "ticket": "T-021",
+   "issue": "webhook_raw_body",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 3,
+   "llm_calls": 2,
+   "prompt_tokens": 1404,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "b0e7fc358ab54b66b8ff373dd8fd0527",
+   "used_memory": "a3ad3111-c87d-4876-ae15-1ae3cac25ddf",
+   "search_ms": 1443,
+   "slice_tokens": 618,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-WH-SECRET",
+     0.727
+    ],
+    [
+     "FIX-WH-RAWBODY",
+     0.577
+    ],
+    [
+     "FIX-SCA-V2",
+     0.3
+    ],
+    [
+     "FIX-APNS-P8",
+     0.298
+    ]
+   ],
+   "rejected_candidates": 1,
+   "fix_code": "FIX-WH-RAWBODY",
+   "message_id": null,
+   "wall_ms": 2327
+  },
+  {
+   "ticket": "T-022",
+   "issue": "sca_timeout",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1323,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "4874130affd340b38ad00f9f199977a7",
+   "used_memory": "a5f9c29a-eba0-4b4b-b4df-fd647dd53d0b",
+   "search_ms": 1286,
+   "slice_tokens": 590,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.688
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.335
+    ],
+    [
+     "FIX-APNS-P8",
+     0.329
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.284
+    ],
+    [
+     "FIX-WH-RAWBODY",
+     0.276
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-SCA-V2",
+   "message_id": null,
+   "wall_ms": 2251
+  },
+  {
+   "ticket": "T-023",
+   "issue": "apns_expired",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1073,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "424a42e7912d462c99e73c8fd7b159bc",
+   "used_memory": "012948a2-7487-4788-a500-c3dab5fdb4e2",
+   "search_ms": 1307,
+   "slice_tokens": 470,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-APNS-P8",
+     0.565
+    ],
+    [
+     "FIX-SCA-V2",
+     0.342
+    ],
+    [
+     "FIX-SEPA-IBAN",
+     0.277
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-APNS-P8",
+   "message_id": null,
+   "wall_ms": 2266
+  },
+  {
+   "ticket": "T-024",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1067,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "680a18140b684004a3eac2a7bda1b145",
+   "used_memory": "25d8a2b5-377b-423f-a305-bb302efd9e9c",
+   "search_ms": 1530,
+   "slice_tokens": 462,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.532
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.27
+    ],
+    [
+     "FIX-ROLL-KEY",
+     0.253
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN",
+   "message_id": null,
+   "wall_ms": 2435
+  },
+  {
+   "ticket": "T-025",
+   "issue": "invoice_currency",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 922,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "244c6c2a49d04f88804edbaf27394ffa",
+   "used_memory": "44784039-8cfa-4f06-9718-62159dc79ed1",
+   "search_ms": 1309,
+   "slice_tokens": 392,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.539
+    ],
+    [
+     "FIX-SEPA-IBAN",
+     0.343
+    ],
+    [
+     "FIX-TZ-IANA",
+     0.279
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-CUSTOMER-CURRENCY",
+   "message_id": null,
+   "wall_ms": 2237
+  },
+  {
+   "ticket": "T-026",
+   "issue": "sepa_refund_iban",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 896,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "5b071d5e1d1347058237fb71b31ebcb9",
+   "used_memory": "5d070566-57b5-43ea-b2bb-6fe7134d3eb1",
+   "search_ms": 1352,
+   "slice_tokens": 380,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SEPA-IBAN",
+     0.63
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.348
+    ],
+    [
+     "FIX-SCA-V2",
+     0.345
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.344
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-SEPA-IBAN",
+   "message_id": null,
+   "wall_ms": 2227
+  },
+  {
+   "ticket": "T-027",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1074,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "e9e635879dcd4bfa92c5dca1cbaa43a6",
+   "used_memory": "8a259527-b27d-4519-a9f0-5b7963f47f83",
+   "search_ms": 1489,
+   "slice_tokens": 466,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-ROLL-KEY",
+     0.485
+    ],
+    [
+     "FIX-EXPORT-ASYNC",
+     0.379
+    ],
+    [
+     "FIX-WH-SECRET",
+     0.311
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-ROLL-KEY",
+   "message_id": null,
+   "wall_ms": 2407
+  },
+  {
+   "ticket": "T-028",
+   "issue": "webhook_raw_body",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 3,
+   "llm_calls": 2,
+   "prompt_tokens": 1330,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "9f7da315fbf14a94868d20b5c335f97a",
+   "used_memory": "a3ad3111-c87d-4876-ae15-1ae3cac25ddf",
+   "search_ms": 1713,
+   "slice_tokens": 579,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-WH-SECRET",
+     0.587
+    ],
+    [
+     "FIX-WH-RAWBODY",
+     0.559
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.396
+    ],
+    [
+     "FIX-APNS-P8",
+     0.328
+    ]
+   ],
+   "rejected_candidates": 1,
+   "fix_code": "FIX-WH-RAWBODY",
+   "message_id": null,
+   "wall_ms": 2602
+  },
+  {
+   "ticket": "T-029",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1368,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "a4237a93906c41afb2da1053bed4cdb9",
+   "used_memory": "ece579eb-d09b-4e95-a798-9ea715d2995b",
+   "search_ms": 1142,
+   "slice_tokens": 615,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-WH-SECRET",
+     0.554
+    ],
+    [
+     "FIX-WH-RAWBODY",
+     0.52
+    ],
+    [
+     "FIX-APNS-P8",
+     0.319
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.276
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-WH-SECRET",
+   "message_id": null,
+   "wall_ms": 2050
+  },
+  {
+   "ticket": "T-030",
+   "issue": "dst_report_hour",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 944,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "d25d9e61678e457fabf4b9c8fcc5e918",
+   "used_memory": "d7578ddd-f1c7-424e-801e-411411826063",
+   "search_ms": 1327,
+   "slice_tokens": 408,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-TZ-IANA",
+     0.558
+    ],
+    [
+     "FIX-APNS-P8",
+     0.296
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.257
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-TZ-IANA",
+   "message_id": null,
+   "wall_ms": 2199
+  },
+  {
+   "ticket": "T-031",
+   "issue": "export_row_limit",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 773,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "2dd10f6504994ed38799ca5cdad9c148",
+   "used_memory": "09cc5a3a-0ea7-4b93-98a2-b262a58d3bce",
+   "search_ms": 1765,
+   "slice_tokens": 316,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-EXPORT-ASYNC",
+     0.47
+    ],
+    [
+     "FIX-SEPA-IBAN",
+     0.365
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.359
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-EXPORT-ASYNC",
+   "message_id": null,
+   "wall_ms": 2641
+  },
+  {
+   "ticket": "T-032",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1225,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "0735c42423454db198c9b6f88afc656d",
+   "used_memory": "25d8a2b5-377b-423f-a305-bb302efd9e9c",
+   "search_ms": 1466,
+   "slice_tokens": 544,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.474
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.382
+    ],
+    [
+     "FIX-APNS-P8",
+     0.324
+    ],
+    [
+     "FIX-SCA-V2",
+     0.309
+    ],
+    [
+     "FIX-SEPA-IBAN",
+     0.305
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN",
+   "message_id": null,
+   "wall_ms": 2339
+  },
+  {
+   "ticket": "T-033",
+   "issue": "sca_timeout",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1103,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "1ed823b6c139474e892737c34a95721b",
+   "used_memory": "a5f9c29a-eba0-4b4b-b4df-fd647dd53d0b",
+   "search_ms": 1869,
+   "slice_tokens": 481,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SCA-V2",
+     0.689
+    ],
+    [
+     "FIX-SEPA-IBAN",
+     0.357
+    ],
+    [
+     "FIX-FIRSTPARTY-DOMAIN",
+     0.315
+    ],
+    [
+     "FIX-APNS-P8",
+     0.302
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-SCA-V2",
+   "message_id": null,
+   "wall_ms": 2844
+  },
+  {
+   "ticket": "T-034",
+   "issue": "apns_expired",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 641,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "121360cb6f1d4ca5a206ea6f68190e23",
+   "used_memory": "02258d5e-8d7f-4d36-9245-e7ba3dbd1aa1",
+   "search_ms": 1497,
+   "slice_tokens": 259,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "low",
+   "candidates": [
+    [
+     "FIX-APNS-P8",
+     0.448
+    ],
+    [
+     "FIX-SEPA-IBAN",
+     0.394
+    ],
+    [
+     "FIX-ROLL-KEY",
+     0.384
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-APNS-P8",
+   "message_id": null,
+   "wall_ms": 2372
+  },
+  {
+   "ticket": "T-035",
+   "issue": "invoice_currency",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 926,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "bc677fdbcc7c41bfac81f928d7ede8c7",
+   "used_memory": "44784039-8cfa-4f06-9718-62159dc79ed1",
+   "search_ms": 1369,
+   "slice_tokens": 395,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.598
+    ],
+    [
+     "FIX-SEPA-IBAN",
+     0.379
+    ],
+    [
+     "FIX-SCA-V2",
+     0.301
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-CUSTOMER-CURRENCY",
+   "message_id": null,
+   "wall_ms": 2335
+  },
+  {
+   "ticket": "T-036",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-bravo",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 1266,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "2695d56bf35b47c3a40d36fd5c2df801",
+   "used_memory": "8a259527-b27d-4519-a9f0-5b7963f47f83",
+   "search_ms": 1487,
+   "slice_tokens": 561,
+   "kb_hits": 1,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-ROLL-KEY",
+     0.403
+    ],
+    [
+     "FIX-EXPORT-ASYNC",
+     0.297
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-ROLL-KEY",
+   "message_id": null,
+   "wall_ms": 2363
+  },
+  {
+   "ticket": "T-037",
+   "issue": "sepa_refund_iban",
+   "agent": "resolver-alpha",
+   "mode": "meko",
+   "path": "reuse",
+   "tool_steps": 2,
+   "llm_calls": 2,
+   "prompt_tokens": 926,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "conversation_id": "34421bcc45d94722bcf40eaa4a646316",
+   "used_memory": "727e5d86-adef-434a-b565-db6122889fbe",
+   "search_ms": 1342,
+   "slice_tokens": 395,
+   "kb_hits": 0,
+   "memory_hits": 5,
+   "match_quality": "mid",
+   "candidates": [
+    [
+     "FIX-SEPA-IBAN",
+     0.64
+    ],
+    [
+     "FIX-CUSTOMER-CURRENCY",
+     0.362
+    ],
+    [
+     "FIX-SCA-V2",
+     0.348
+    ]
+   ],
+   "rejected_candidates": 0,
+   "fix_code": "FIX-SEPA-IBAN",
+   "message_id": null,
+   "wall_ms": 2221
+  }
+ ],
+ "events": [
+  {
+   "t": 1796663027.12,
+   "who": "librarian",
+   "what": "uploaded 5 product docs into the shared knowledge base"
+  },
+  {
+   "t": 1796663027.12,
+   "who": "setup",
+   "what": "datapacks ready: support=cc6e12df-c5ff-4501-b0c8-8f63561f8d99 inbox=82775be1-277e-412c-bce4-7166c4dda24f"
+  },
+  {
+   "t": 1796663027.12,
+   "who": "triage",
+   "what": "T-001 (chat) -> resolver-alpha: \"Since yesterday a lot of our European customers can't pay. The card at\""
+  },
+  {
+   "t": 1796663029.84,
+   "who": "resolver-alpha",
+   "what": "T-001 submitted FIX-SCA-V2 to the review inbox"
+  },
+  {
+   "t": 1796663033.56,
+   "who": "support-lead",
+   "what": "Approved FIX-SCA-V2 from resolver-alpha: verified on T-001; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663034.12,
+   "who": "resolver-alpha",
+   "what": "T-001 investigated, learned FIX-SCA-V2: 6 steps, 20,703 prompt tokens"
+  },
+  {
+   "t": 1796663034.12,
+   "who": "triage",
+   "what": "T-002 (email) -> resolver-bravo: \"All our webhooks started failing with invalid signature this morning. \""
+  },
+  {
+   "t": 1796663035.96,
+   "who": "resolver-bravo",
+   "what": "T-002 memory suggested FIX-SCA-V2 but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663037.51,
+   "who": "resolver-bravo",
+   "what": "T-002 submitted FIX-WH-SECRET to the review inbox"
+  },
+  {
+   "t": 1796663041.43,
+   "who": "support-lead",
+   "what": "Approved FIX-WH-SECRET from resolver-bravo: verified on T-002; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663041.99,
+   "who": "resolver-bravo",
+   "what": "T-002 investigated, learned FIX-WH-SECRET: 6 steps, 15,565 prompt tokens"
+  },
+  {
+   "t": 1796663042.0,
+   "who": "triage",
+   "what": "T-003 (chat) -> resolver-alpha: \"Our CSV export of last year's invoices stops at exactly 10,000 rows. W\""
+  },
+  {
+   "t": 1796663044.66,
+   "who": "resolver-alpha",
+   "what": "T-003 submitted FIX-EXPORT-ASYNC to the review inbox"
+  },
+  {
+   "t": 1796663048.57,
+   "who": "support-lead",
+   "what": "Approved FIX-EXPORT-ASYNC from resolver-alpha: verified on T-003; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663049.15,
+   "who": "resolver-alpha",
+   "what": "T-003 investigated, learned FIX-EXPORT-ASYNC: 4 steps, 9,633 prompt tokens"
+  },
+  {
+   "t": 1796663049.15,
+   "who": "triage",
+   "what": "T-004 (email) -> resolver-bravo: \"Renewals from Danish and Swedish customers keep failing at the 3-D Sec\""
+  },
+  {
+   "t": 1796663051.44,
+   "who": "resolver-bravo",
+   "what": "T-004 reused shared fix FIX-SCA-V2: 2 steps, 829 prompt tokens"
+  },
+  {
+   "t": 1796663051.44,
+   "who": "triage",
+   "what": "T-005 (chat) -> resolver-alpha: \"Customers on iPhone can't log into our billing portal, it keeps sendin\""
+  },
+  {
+   "t": 1796663053.05,
+   "who": "resolver-alpha",
+   "what": "T-005 memory suggested FIX-SCA-V2, FIX-WH-SECRET but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663053.95,
+   "who": "resolver-alpha",
+   "what": "T-005 submitted FIX-FIRSTPARTY-DOMAIN to the review inbox"
+  },
+  {
+   "t": 1796663057.81,
+   "who": "support-lead",
+   "what": "Approved FIX-FIRSTPARTY-DOMAIN from resolver-alpha: verified on T-005; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663058.37,
+   "who": "resolver-alpha",
+   "what": "T-005 investigated, learned FIX-FIRSTPARTY-DOMAIN: 8 steps, 23,626 prompt tokens"
+  },
+  {
+   "t": 1796663058.38,
+   "who": "triage",
+   "what": "T-006 (email) -> resolver-bravo: \"Our German customer received an invoice in dollars instead of euros.\""
+  },
+  {
+   "t": 1796663060.68,
+   "who": "resolver-bravo",
+   "what": "T-006 memory suggested FIX-SCA-V2 but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663061.58,
+   "who": "resolver-bravo",
+   "what": "T-006 submitted FIX-CUSTOMER-CURRENCY to the review inbox"
+  },
+  {
+   "t": 1796663066.23,
+   "who": "support-lead",
+   "what": "Approved FIX-CUSTOMER-CURRENCY from resolver-bravo: verified on T-006; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663066.76,
+   "who": "resolver-bravo",
+   "what": "T-006 investigated, learned FIX-CUSTOMER-CURRENCY: 5 steps, 10,730 prompt tokens"
+  },
+  {
+   "t": 1796663066.76,
+   "who": "triage",
+   "what": "T-007 (chat) -> resolver-alpha: \"Webhook endpoint returns 400 for every event since about 9am, signatur\""
+  },
+  {
+   "t": 1796663068.9,
+   "who": "resolver-alpha",
+   "what": "T-007 reused shared fix FIX-WH-SECRET: 2 steps, 1,288 prompt tokens"
+  },
+  {
+   "t": 1796663068.9,
+   "who": "triage",
+   "what": "T-008 (email) -> resolver-bravo: \"We upgraded to Growth last week but still get 429 Too Many Requests at\""
+  },
+  {
+   "t": 1796663070.62,
+   "who": "resolver-bravo",
+   "what": "T-008 memory suggested FIX-EXPORT-ASYNC, FIX-WH-SECRET, FIX-FIRSTPARTY-DOMAIN but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663071.52,
+   "who": "resolver-bravo",
+   "what": "T-008 submitted FIX-ROLL-KEY to the review inbox"
+  },
+  {
+   "t": 1796663075.19,
+   "who": "support-lead",
+   "what": "Approved FIX-ROLL-KEY from resolver-bravo: verified on T-008; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663075.75,
+   "who": "resolver-bravo",
+   "what": "T-008 investigated, learned FIX-ROLL-KEY: 7 steps, 11,109 prompt tokens"
+  },
+  {
+   "t": 1796663075.75,
+   "who": "triage",
+   "what": "T-009 (chat) -> resolver-alpha: \"The transactions export is missing everything after mid-March, the fil\""
+  },
+  {
+   "t": 1796663077.97,
+   "who": "resolver-alpha",
+   "what": "T-009 reused shared fix FIX-EXPORT-ASYNC: 2 steps, 633 prompt tokens"
+  },
+  {
+   "t": 1796663077.98,
+   "who": "triage",
+   "what": "T-010 (email) -> resolver-bravo: \"Our EU subscribers say the bank verification popup takes forever and t\""
+  },
+  {
+   "t": 1796663080.17,
+   "who": "resolver-bravo",
+   "what": "T-010 reused shared fix FIX-SCA-V2: 2 steps, 1,075 prompt tokens"
+  },
+  {
+   "t": 1796663080.17,
+   "who": "triage",
+   "what": "T-011 (chat) -> resolver-alpha: \"Our team stopped getting push notifications on iPhone from the merchan\""
+  },
+  {
+   "t": 1796663081.99,
+   "who": "resolver-alpha",
+   "what": "T-011 memory suggested FIX-WH-SECRET, FIX-FIRSTPARTY-DOMAIN, FIX-SCA-V2 but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663082.93,
+   "who": "resolver-alpha",
+   "what": "T-011 submitted FIX-APNS-P8 to the review inbox"
+  },
+  {
+   "t": 1796663087.29,
+   "who": "support-lead",
+   "what": "Approved FIX-APNS-P8 from resolver-alpha: verified on T-011; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663087.85,
+   "who": "resolver-alpha",
+   "what": "T-011 investigated, learned FIX-APNS-P8: 8 steps, 17,351 prompt tokens"
+  },
+  {
+   "t": 1796663087.85,
+   "who": "triage",
+   "what": "T-012 (email) -> resolver-bravo: \"Our daily revenue report used to arrive at 8:00, now it comes at 9:00.\""
+  },
+  {
+   "t": 1796663089.45,
+   "who": "resolver-bravo",
+   "what": "T-012 memory suggested FIX-CUSTOMER-CURRENCY, FIX-WH-SECRET, FIX-EXPORT-ASYNC but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663090.17,
+   "who": "support-lead",
+   "what": "answered escalation T-012: FIX-TZ-IANA (verified)"
+  },
+  {
+   "t": 1796663091.4,
+   "who": "resolver-bravo",
+   "what": "T-012 escalated, lead taught FIX-TZ-IANA: 11 steps, 40,285 prompt tokens"
+  },
+  {
+   "t": 1796663091.51,
+   "who": "triage",
+   "what": "T-013 (chat) -> resolver-alpha: \"Some webhooks fail signature verification, others pass. Small ping eve\""
+  },
+  {
+   "t": 1796663093.15,
+   "who": "resolver-alpha",
+   "what": "T-013 memory suggested FIX-WH-SECRET, FIX-APNS-P8, FIX-SCA-V2 but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663094.06,
+   "who": "resolver-alpha",
+   "what": "T-013 submitted FIX-WH-RAWBODY to the review inbox"
+  },
+  {
+   "t": 1796663105.61,
+   "who": "support-lead",
+   "what": "Approved FIX-WH-RAWBODY from resolver-alpha: verified on T-013; redacted customer email; saved as shared memory. Narrowed memory ece579eb that was misapplied."
+  },
+  {
+   "t": 1796663106.19,
+   "who": "resolver-alpha",
+   "what": "T-013 investigated, learned FIX-WH-RAWBODY: 9 steps, 26,201 prompt tokens"
+  },
+  {
+   "t": 1796663106.2,
+   "who": "triage",
+   "what": "T-014 (email) -> resolver-bravo: \"Portal login loops forever in Safari. Chrome works.\""
+  },
+  {
+   "t": 1796663108.73,
+   "who": "resolver-bravo",
+   "what": "T-014 reused shared fix FIX-FIRSTPARTY-DOMAIN: 2 steps, 1,315 prompt tokens"
+  },
+  {
+   "t": 1796663108.73,
+   "who": "triage",
+   "what": "T-015 (chat) -> resolver-alpha: \"Invoice PDF shows USD but this customer pays in GBP.\""
+  },
+  {
+   "t": 1796663111.04,
+   "who": "resolver-alpha",
+   "what": "T-015 reused shared fix FIX-CUSTOMER-CURRENCY: 2 steps, 1,078 prompt tokens"
+  },
+  {
+   "t": 1796663111.05,
+   "who": "triage",
+   "what": "T-016 (email) -> resolver-bravo: \"A refund to a customer who paid by SEPA has been pending for 9 days.\""
+  },
+  {
+   "t": 1796663113.88,
+   "who": "resolver-bravo",
+   "what": "T-016 memory suggested FIX-SCA-V2, FIX-CUSTOMER-CURRENCY, FIX-WH-SECRET but the condition didn't hold -> investigating"
+  },
+  {
+   "t": 1796663114.79,
+   "who": "resolver-bravo",
+   "what": "T-016 submitted FIX-SEPA-IBAN to the review inbox"
+  },
+  {
+   "t": 1796663118.68,
+   "who": "support-lead",
+   "what": "Approved FIX-SEPA-IBAN from resolver-bravo: verified on T-016; redacted customer email; saved as shared memory."
+  },
+  {
+   "t": 1796663119.25,
+   "who": "resolver-bravo",
+   "what": "T-016 investigated, learned FIX-SEPA-IBAN: 8 steps, 16,341 prompt tokens"
+  },
+  {
+   "t": 1796663119.26,
+   "who": "triage",
+   "what": "T-017 (chat) -> resolver-alpha: \"Getting rate limited way below 100 rps after our plan upgrade.\""
+  },
+  {
+   "t": 1796663122.09,
+   "who": "resolver-alpha",
+   "what": "T-017 reused shared fix FIX-ROLL-KEY: 2 steps, 864 prompt tokens"
+  },
+  {
+   "t": 1796663122.09,
+   "who": "triage",
+   "what": "T-018 (email) -> resolver-bravo: \"Our server rejects every Lumen webhook now: 'No signatures found match\""
+  },
+  {
+   "t": 1796663124.43,
+   "who": "resolver-bravo",
+   "what": "T-018 reused shared fix FIX-WH-SECRET: 2 steps, 1,514 prompt tokens"
+  },
+  {
+   "t": 1796663124.43,
+   "who": "triage",
+   "what": "T-019 (chat) -> resolver-alpha: \"The scheduled weekly report is one hour late ever since the clocks cha\""
+  },
+  {
+   "t": 1796663126.82,
+   "who": "resolver-alpha",
+   "what": "T-019 reused shared fix FIX-TZ-IANA: 2 steps, 672 prompt tokens"
+  },
+  {
+   "t": 1796663126.82,
+   "who": "triage",
+   "what": "T-020 (email) -> resolver-bravo: \"Exported customers list only has 10000 lines, we have 23k customers.\""
+  },
+  {
+   "t": 1796663129.01,
+   "who": "resolver-bravo",
+   "what": "T-020 reused shared fix FIX-EXPORT-ASYNC: 2 steps, 985 prompt tokens"
+  },
+  {
+   "t": 1796663129.02,
+   "who": "triage",
+   "what": "T-021 (chat) -> resolver-alpha: \"Webhook signatures fail intermittently for us - we haven't rotated any\""
+  },
+  {
+   "t": 1796663131.35,
+   "who": "resolver-alpha",
+   "what": "T-021 reused shared fix FIX-WH-RAWBODY: 3 steps, 1,404 prompt tokens"
+  },
+  {
+   "t": 1796663131.36,
+   "who": "triage",
+   "what": "T-022 (email) -> resolver-bravo: \"Checkout failing for some cards from the Nordics - error authenticatio\""
+  },
+  {
+   "t": 1796663133.61,
+   "who": "resolver-bravo",
+   "what": "T-022 reused shared fix FIX-SCA-V2: 2 steps, 1,323 prompt tokens"
+  },
+  {
+   "t": 1796663133.61,
+   "who": "triage",
+   "what": "T-023 (chat) -> resolver-alpha: \"iOS app notifications for failed payments stopped a few days ago, Andr\""
+  },
+  {
+   "t": 1796663135.88,
+   "who": "resolver-alpha",
+   "what": "T-023 reused shared fix FIX-APNS-P8: 2 steps, 1,073 prompt tokens"
+  },
+  {
+   "t": 1796663135.88,
+   "who": "triage",
+   "what": "T-024 (email) -> resolver-bravo: \"Mac users stuck in a redirect loop on billing.ourdomain.com when they \""
+  },
+  {
+   "t": 1796663138.32,
+   "who": "resolver-bravo",
+   "what": "T-024 reused shared fix FIX-FIRSTPARTY-DOMAIN: 2 steps, 1,067 prompt tokens"
+  },
+  {
+   "t": 1796663138.32,
+   "who": "triage",
+   "what": "T-025 (chat) -> resolver-alpha: \"Wrong currency on the invoice for one of our French clients, it should\""
+  },
+  {
+   "t": 1796663140.56,
+   "who": "resolver-alpha",
+   "what": "T-025 reused shared fix FIX-CUSTOMER-CURRENCY: 2 steps, 922 prompt tokens"
+  },
+  {
+   "t": 1796663140.56,
+   "who": "triage",
+   "what": "T-026 (email) -> resolver-bravo: \"SEPA refund still not received by the customer after two weeks, status\""
+  },
+  {
+   "t": 1796663142.79,
+   "who": "resolver-bravo",
+   "what": "T-026 reused shared fix FIX-SEPA-IBAN: 2 steps, 896 prompt tokens"
+  },
+  {
+   "t": 1796663142.8,
+   "who": "triage",
+   "what": "T-027 (chat) -> resolver-alpha: \"429 errors on our sync job even though we're on the bigger plan now.\""
+  },
+  {
+   "t": 1796663145.2,
+   "who": "resolver-alpha",
+   "what": "T-027 reused shared fix FIX-ROLL-KEY: 2 steps, 1,074 prompt tokens"
+  },
+  {
+   "t": 1796663145.21,
+   "who": "triage",
+   "what": "T-028 (email) -> resolver-bravo: \"Invalid signature on invoice.paid webhooks but customer.created ones v\""
+  },
+  {
+   "t": 1796663147.81,
+   "who": "resolver-bravo",
+   "what": "T-028 reused shared fix FIX-WH-RAWBODY: 3 steps, 1,330 prompt tokens"
+  },
+  {
+   "t": 1796663147.81,
+   "who": "triage",
+   "what": "T-029 (chat) -> resolver-alpha: \"Since this morning not a single webhook verifies. Did you change somet\""
+  },
+  {
+   "t": 1796663149.86,
+   "who": "resolver-alpha",
+   "what": "T-029 reused shared fix FIX-WH-SECRET: 2 steps, 1,368 prompt tokens"
+  },
+  {
+   "t": 1796663149.87,
+   "who": "triage",
+   "what": "T-030 (email) -> resolver-bravo: \"Morning report email shifted by an hour - can you fix the schedule?\""
+  },
+  {
+   "t": 1796663152.07,
+   "who": "resolver-bravo",
+   "what": "T-030 reused shared fix FIX-TZ-IANA: 2 steps, 944 prompt tokens"
+  },
+  {
+   "t": 1796663152.07,
+   "who": "triage",
+   "what": "T-031 (chat) -> resolver-alpha: \"Year-end export looks truncated, can you check? Need all payments for \""
+  },
+  {
+   "t": 1796663154.71,
+   "who": "resolver-alpha",
+   "what": "T-031 reused shared fix FIX-EXPORT-ASYNC: 2 steps, 773 prompt tokens"
+  },
+  {
+   "t": 1796663154.72,
+   "who": "triage",
+   "what": "T-032 (email) -> resolver-bravo: \"Our customers using Safari can't access their invoices - login just re\""
+  },
+  {
+   "t": 1796663157.06,
+   "who": "resolver-bravo",
+   "what": "T-032 reused shared fix FIX-FIRSTPARTY-DOMAIN: 2 steps, 1,225 prompt tokens"
+  },
+  {
+   "t": 1796663157.06,
+   "who": "triage",
+   "what": "T-033 (chat) -> resolver-alpha: \"Why are EU card payments timing out during SCA? US cards are fine.\""
+  },
+  {
+   "t": 1796663159.91,
+   "who": "resolver-alpha",
+   "what": "T-033 reused shared fix FIX-SCA-V2: 2 steps, 1,103 prompt tokens"
+  },
+  {
+   "t": 1796663159.91,
+   "who": "triage",
+   "what": "T-034 (email) -> resolver-bravo: \"No more alerts on our iPhones since end of November.\""
+  },
+  {
+   "t": 1796663162.28,
+   "who": "resolver-bravo",
+   "what": "T-034 reused shared fix FIX-APNS-P8: 2 steps, 641 prompt tokens"
+  },
+  {
+   "t": 1796663162.29,
+   "who": "triage",
+   "what": "T-035 (chat) -> resolver-alpha: \"A customer complained their invoice is in the wrong currency, contract\""
+  },
+  {
+   "t": 1796663164.62,
+   "who": "resolver-alpha",
+   "what": "T-035 reused shared fix FIX-CUSTOMER-CURRENCY: 2 steps, 926 prompt tokens"
+  },
+  {
+   "t": 1796663164.63,
+   "who": "triage",
+   "what": "T-036 (email) -> resolver-bravo: \"Why does the API still throttle us at the Starter limit? We pay for Gr\""
+  },
+  {
+   "t": 1796663166.99,
+   "who": "resolver-bravo",
+   "what": "T-036 reused shared fix FIX-ROLL-KEY: 2 steps, 1,266 prompt tokens"
+  },
+  {
+   "t": 1796663167.0,
+   "who": "triage",
+   "what": "T-037 (chat) -> resolver-alpha: \"Refund for a direct debit payment stuck in 'pending'. Customer is angr\""
+  },
+  {
+   "t": 1796663169.22,
+   "who": "resolver-alpha",
+   "what": "T-037 reused shared fix FIX-SEPA-IBAN: 2 steps, 926 prompt tokens"
+  }
+ ],
+ "meko_calls": [
+  {
+   "agent": "never-twice:setup",
+   "tool": "conversation_create",
+   "ms": 378,
+   "args": {
+    "title": "setup never-twice-support",
+    "agent_id": "never-twice:setup"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "datapack_list",
+   "ms": 421,
+   "args": {
+    "conversation_id": "bc278fd0d0c6482a9f17eea71c6c4ed7",
+    "query": "never-twice-support"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "datapack_delete",
+   "ms": 1057,
+   "args": {
+    "datapack_id": "4ac93ab2-9e68-46ee-8156-4c7eeab3741c",
+    "conversation_id": "bc278fd0d0c6482a9f17eea71c6c4ed7"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "datapack_create",
+   "ms": 796,
+   "args": {
+    "name": "never-twice-support",
+    "conversation_id": "bc278fd0d0c6482a9f17eea71c6c4ed7"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "conversation_create",
+   "ms": 358,
+   "args": {
+    "title": "setup never-twice-inbox",
+    "agent_id": "never-twice:setup"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "datapack_list",
+   "ms": 265,
+   "args": {
+    "conversation_id": "bf1d19c1db6e4ce4a1227b6983655917",
+    "query": "never-twice-inbox"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "datapack_delete",
+   "ms": 942,
+   "args": {
+    "datapack_id": "4620dadd-e33c-4c77-bc2c-8f1756b0f432",
+    "conversation_id": "bf1d19c1db6e4ce4a1227b6983655917"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "datapack_create",
+   "ms": 631,
+   "args": {
+    "name": "never-twice-inbox",
+    "conversation_id": "bf1d19c1db6e4ce4a1227b6983655917"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "conversation_create",
+   "ms": 332,
+   "args": {
+    "title": "setup describe",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:setup"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:setup",
+   "tool": "datapack_update",
+   "ms": 272,
+   "args": {
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "conversation_id": "0215467a3a1e4d16bd19639c5f898071",
+    "description": "Never Twice: shared, approved support context for Lumen Billing (synthetic)."
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "conversation_create",
+   "ms": 320,
+   "args": {
+    "title": "knowledge base upload",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_upload_document",
+   "ms": 350,
+   "args": {
+    "filename": "identity-and-sso.md",
+    "size": 706,
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "content_hash": "db35d4494bde5dfa896726e4b8d5d5a8698dbfaf5841635934f9bd3e06d3077f",
+    "content_head_base64": "IyBMdW1lbiBCaWxsaW5nIOKAlCBTaWduLWluLCBTU08gYW5kIHRoZSBjdXN0b21lciBwb3J0YWwKCiMjIFNpbmdsZSBzaWduLW9uCi0gV29ya3NwYWNlcyBvbiBHcm93dGggYW5kIFNjYWxlIGNhbiBlbmFibGUgU0FNTCBvciBPSURDIHNpbmdsZSBzaWduLW9uLgot\u2026",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_upload_document",
+   "ms": 332,
+   "args": {
+    "filename": "invoices-refunds-notifications.md",
+    "size": 877,
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "content_hash": "a842de1532934a7d4572e7d52f772fd2a0e2893a88181162eda0ae1b02e6bcc3",
+    "content_head_base64": "IyBMdW1lbiBCaWxsaW5nIOKAlCBJbnZvaWNlcywgcmVmdW5kcyBhbmQgbm90aWZpY2F0aW9ucwoKIyMgSW52b2ljZXMKLSBJbnZvaWNlcyBhcmUgZ2VuZXJhdGVkIGluIHRoZSBjdXN0b21lcidzIGN1cnJlbmN5IHdoZW4gYGN1c3RvbWVyLmN1cnJlbmN5YCBpcyBz\u2026",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_upload_document",
+   "ms": 373,
+   "args": {
+    "filename": "payments-and-3ds.md",
+    "size": 1245,
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "content_hash": "3d3e1d76db1bef38127d296eadae18b65bbf95782720289e3ffef86dc79178e6",
+    "content_head_base64": "IyBMdW1lbiBCaWxsaW5nIOKAlCBQYXltZW50cywgY2FyZHMgYW5kIDMtRCBTZWN1cmUKCkx1bWVuIEJpbGxpbmcgaXMgYSBzdWJzY3JpcHRpb24gYmlsbGluZyBwbGF0Zm9ybSB1c2VkIGJ5IHNtYWxsIFNhYVMgY29tcGFuaWVzLiBNZXJjaGFudHMgY29ubmVjdCBh\u2026",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_upload_document",
+   "ms": 337,
+   "args": {
+    "filename": "support-policy.md",
+    "size": 626,
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "content_hash": "4da61807adc206110b09ab9beb1669c63d2e843116ce6b516c1d33da566b99fd",
+    "content_head_base64": "IyBMdW1lbiBCaWxsaW5nIOKAlCBTdXBwb3J0IHBvbGljeSBmb3IgYWdlbnRzIChodW1hbiBhbmQgQUkpCgoxLiBTZWFyY2ggc2hhcmVkIGNvbnRleHQgYmVmb3JlIGludmVzdGlnYXRpbmcuIElmIGEgdmVyaWZpZWQgZml4IGV4aXN0cywgYXBwbHkgaXQgYW5kIGNp\u2026",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_upload_document",
+   "ms": 304,
+   "args": {
+    "filename": "webhooks-and-api.md",
+    "size": 1246,
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "content_hash": "4bd93a64793541a8f6ecfaa94f9c7186fd69e6386ea89a055307105b4064069f",
+    "content_head_base64": "IyBMdW1lbiBCaWxsaW5nIOKAlCBBUEksIHdlYmhvb2tzIGFuZCByYXRlIGxpbWl0cwoKIyMgQVBJIGtleXMKLSBFYWNoIHdvcmtzcGFjZSBoYXMgbGl2ZSBhbmQgdGVzdCBBUEkga2V5cy4gS2V5cyBhcmUgdGllZCB0byB0aGUgcGxhbiB0aGF0IHdhcyBhY3RpdmUg\u2026",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_document_status",
+   "ms": 292,
+   "args": {
+    "document_key": "7d64848e-af08-4a9a-ada0-5a756a17dd65/cc6e12df-c5ff-4501-b0c8-8f63561f8d99/db35d4494bde5dfa896726e4b8d5d5a8698dbfaf5841635934f9bd3e06d3077f/identity-and-sso.md",
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_document_status",
+   "ms": 290,
+   "args": {
+    "document_key": "7d64848e-af08-4a9a-ada0-5a756a17dd65/cc6e12df-c5ff-4501-b0c8-8f63561f8d99/db35d4494bde5dfa896726e4b8d5d5a8698dbfaf5841635934f9bd3e06d3077f/identity-and-sso.md",
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_document_status",
+   "ms": 283,
+   "args": {
+    "document_key": "7d64848e-af08-4a9a-ada0-5a756a17dd65/cc6e12df-c5ff-4501-b0c8-8f63561f8d99/a842de1532934a7d4572e7d52f772fd2a0e2893a88181162eda0ae1b02e6bcc3/invoices-refunds-notifications.md",
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_document_status",
+   "ms": 408,
+   "args": {
+    "document_key": "7d64848e-af08-4a9a-ada0-5a756a17dd65/cc6e12df-c5ff-4501-b0c8-8f63561f8d99/3d3e1d76db1bef38127d296eadae18b65bbf95782720289e3ffef86dc79178e6/payments-and-3ds.md",
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_document_status",
+   "ms": 331,
+   "args": {
+    "document_key": "7d64848e-af08-4a9a-ada0-5a756a17dd65/cc6e12df-c5ff-4501-b0c8-8f63561f8d99/4da61807adc206110b09ab9beb1669c63d2e843116ce6b516c1d33da566b99fd/support-policy.md",
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:librarian",
+   "tool": "knowledgebase_document_status",
+   "ms": 264,
+   "args": {
+    "document_key": "7d64848e-af08-4a9a-ada0-5a756a17dd65/cc6e12df-c5ff-4501-b0c8-8f63561f8d99/4bd93a64793541a8f6ecfaa94f9c7186fd69e6386ea89a055307105b4064069f/webhooks-and-api.md",
+    "conversation_id": "00752b05774e47b4a06592de596c1955",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:librarian"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 348,
+   "args": {
+    "title": "T-001 Since yesterday a lot of our European customers ",
+    "metadata": "{\"ticket\": \"T-001\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1251,
+   "args": {
+    "query": "Since yesterday a lot of our European customers can't pay. The card attempts show 'authentication_timeout'.",
+    "conversation_id": "aecf23da1b8b41d3976c5fe1baaf075a",
+    "limit": 5,
+    "prompt": "Ticket T-001: Since yesterday a lot of our European customers can't pay. The card attempts show 'authentication_timeout'.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 346,
+   "args": {
+    "title": "review T-001",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_add",
+   "ms": 730,
+   "args": {
+    "text": "Support fix [FIX-SCA-V2] EU card payments fail with authentication_timeout. Applies when: EU cards fail with authentication_timeout and the failing cards share the Nordbank BIN range 4571-xx. Root cau\u2026",
+    "conversation_id": "41ac6c69cd5f45768bfd3f49dc63d6bb",
+    "metadata": "{\"ticket\": \"T-001\", \"verified\": true, \"found_by\": \"resolver-alpha\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 315,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_get_by_id",
+   "ms": 732,
+   "args": {
+    "memory_id": "36a9e5c7-8d14-4412-bfe9-0a08f01ecd02",
+    "conversation_id": "2cba9705651a415ab66a17fff4365097",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 307,
+   "args": {
+    "title": "review T-001 FIX-SCA-V2",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 678,
+   "args": {
+    "text": "Support fix [FIX-SCA-V2] EU card payments fail with authentication_timeout. Applies when: EU cards fail with authentication_timeout and the failing cards share the Nordbank BIN range 4571-xx. Root cau\u2026",
+    "conversation_id": "be8628ae848345c6a5c68abcd24d4957",
+    "metadata": "{\"fix_code\": \"FIX-SCA-V2\", \"source_ticket\": \"T-001\", \"found_by\": \"resolver-alpha\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_delete_by_id",
+   "ms": 1247,
+   "args": {
+    "memory_id": "36a9e5c7-8d14-4412-bfe9-0a08f01ecd02",
+    "conversation_id": "be8628ae848345c6a5c68abcd24d4957",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 444,
+   "args": {
+    "conversation_id": "be8628ae848345c6a5c68abcd24d4957",
+    "input": "Review request: FIX-SCA-V2 on T-001",
+    "output": "Approved FIX-SCA-V2 from resolver-alpha: verified on T-001; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 232,
+   "args": {
+    "conversation_id": "aecf23da1b8b41d3976c5fe1baaf075a",
+    "input": "Since yesterday a lot of our European customers can't pay. The card attempts show 'authentication_timeout'.",
+    "output": "Hi Tomas, thanks for the details. Switch the SCA retry policy to version 2 (Settings > Payments > Authentication). Nordbank-issued cards answer 3-D Secure challenges after the 10-minute window; v2 add\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 5 steps, found root cause 'EU card payments fail with authentication_timeout', verified FIX-SCA-V2.",
+    "plan": "1. context_search -> 0 memories, 0 doc chunks\n2. kb_search: Payments doc: challenge window is 10 minutes; SCA retry policy v1/v2 exists.\n3. pull_payment_attempts: 62 failed attempts in 48h, all respon\u2026",
+    "metadata": "{\"ticket\": \"T-001\", \"path\": \"investigate\", \"tool_steps\": 6, \"llm_calls\": 7, \"prompt_tokens\": 20703, \"fix_code\": \"FIX-SCA-V2\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 322,
+   "args": {
+    "conversation_id": "aecf23da1b8b41d3976c5fe1baaf075a",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 20703,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 284,
+   "args": {
+    "title": "T-002 All our webhooks started failing with invalid si",
+    "metadata": "{\"ticket\": \"T-002\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1558,
+   "args": {
+    "query": "All our webhooks started failing with invalid signature this morning. Nothing changed on our side!",
+    "conversation_id": "61b22c70972e43ba96e9bc5a9979c26f",
+    "limit": 5,
+    "prompt": "Ticket T-002: All our webhooks started failing with invalid signature this morning. Nothing changed on our side!",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 381,
+   "args": {
+    "title": "review T-002",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_add",
+   "ms": 1160,
+   "args": {
+    "text": "Support fix [FIX-WH-SECRET] Webhook signature verification fails after secret rotation. Applies when: every webhook fails signature checks starting right after a 'Roll secret' event in the audit log. \u2026",
+    "conversation_id": "c02296b26c374163bb24c784b57be90d",
+    "metadata": "{\"ticket\": \"T-002\", \"verified\": true, \"found_by\": \"resolver-bravo\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 291,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_get_by_id",
+   "ms": 741,
+   "args": {
+    "memory_id": "32d927c1-2e97-4fd6-88c8-1d337066538c",
+    "conversation_id": "0540ab78a8354ab484d6ed7bd3ee3c34",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 293,
+   "args": {
+    "title": "review T-002 FIX-WH-SECRET",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 478,
+   "args": {
+    "text": "Support fix [FIX-WH-SECRET] Webhook signature verification fails after secret rotation. Applies when: every webhook fails signature checks starting right after a 'Roll secret' event in the audit log. \u2026",
+    "conversation_id": "8fa4c820ba384ccc9fdb6e71d9daa67e",
+    "metadata": "{\"fix_code\": \"FIX-WH-SECRET\", \"source_ticket\": \"T-002\", \"found_by\": \"resolver-bravo\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_delete_by_id",
+   "ms": 1334,
+   "args": {
+    "memory_id": "32d927c1-2e97-4fd6-88c8-1d337066538c",
+    "conversation_id": "8fa4c820ba384ccc9fdb6e71d9daa67e",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 774,
+   "args": {
+    "conversation_id": "8fa4c820ba384ccc9fdb6e71d9daa67e",
+    "input": "Review request: FIX-WH-SECRET on T-002",
+    "output": "Approved FIX-WH-SECRET from resolver-bravo: verified on T-002; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 248,
+   "args": {
+    "conversation_id": "61b22c70972e43ba96e9bc5a9979c26f",
+    "input": "All our webhooks started failing with invalid signature this morning. Nothing changed on our side!",
+    "output": "Hi Elin, thanks for the details. The endpoint's signing secret was rolled in the dashboard but the merchant server still uses the old one. Copy the new secret from Developers > Webhooks > Endpoint and\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 5 steps, found root cause 'Webhook signature verification fails after secret rotation', verified FIX-WH-SECRET.",
+    "plan": "1. context_search -> 1 memories, 1 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.26); check condition -> not met, skip\n3. kb_search: Webhooks doc: HMAC-SHA256 over '<timestamp>.<raw body>\u2026",
+    "metadata": "{\"ticket\": \"T-002\", \"path\": \"investigate\", \"tool_steps\": 6, \"llm_calls\": 6, \"prompt_tokens\": 15565, \"fix_code\": \"FIX-WH-SECRET\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 312,
+   "args": {
+    "conversation_id": "61b22c70972e43ba96e9bc5a9979c26f",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 15565,
+    "output_tokens": 63,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 366,
+   "args": {
+    "title": "T-003 Our CSV export of last year's invoices stops at ",
+    "metadata": "{\"ticket\": \"T-003\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1320,
+   "args": {
+    "query": "Our CSV export of last year's invoices stops at exactly 10,000 rows. We have way more.",
+    "conversation_id": "c8e3e8800f2740c8b15e40d2d194eff2",
+    "limit": 5,
+    "prompt": "Ticket T-003: Our CSV export of last year's invoices stops at exactly 10,000 rows. We have way more.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 412,
+   "args": {
+    "title": "review T-003",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_add",
+   "ms": 561,
+   "args": {
+    "text": "Support fix [FIX-EXPORT-ASYNC] CSV export silently truncates at 10,000 rows. Applies when: an export has exactly 10,000 data rows or stops part-way through a large date range. Root cause and fix: The \u2026",
+    "conversation_id": "ceaa4165a248465ab3f949b842f13452",
+    "metadata": "{\"ticket\": \"T-003\", \"verified\": true, \"found_by\": \"resolver-alpha\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 277,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_get_by_id",
+   "ms": 751,
+   "args": {
+    "memory_id": "cf62efcd-cd27-408b-9dd9-68d176b79f02",
+    "conversation_id": "5c6ea11eb81e464d9f22649254aa6b5d",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 327,
+   "args": {
+    "title": "review T-003 FIX-EXPORT-ASYNC",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 550,
+   "args": {
+    "text": "Support fix [FIX-EXPORT-ASYNC] CSV export silently truncates at 10,000 rows. Applies when: an export has exactly 10,000 data rows or stops part-way through a large date range. Root cause and fix: The \u2026",
+    "conversation_id": "810f870b0a95442f8c7d80b596f1207b",
+    "metadata": "{\"fix_code\": \"FIX-EXPORT-ASYNC\", \"source_ticket\": \"T-003\", \"found_by\": \"resolver-alpha\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_delete_by_id",
+   "ms": 1272,
+   "args": {
+    "memory_id": "cf62efcd-cd27-408b-9dd9-68d176b79f02",
+    "conversation_id": "810f870b0a95442f8c7d80b596f1207b",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 727,
+   "args": {
+    "conversation_id": "810f870b0a95442f8c7d80b596f1207b",
+    "input": "Review request: FIX-EXPORT-ASYNC on T-003",
+    "output": "Approved FIX-EXPORT-ASYNC from resolver-alpha: verified on T-003; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 265,
+   "args": {
+    "conversation_id": "c8e3e8800f2740c8b15e40d2d194eff2",
+    "input": "Our CSV export of last year's invoices stops at exactly 10,000 rows. We have way more.",
+    "output": "Hi Mara, thanks for the details. The synchronous /v1/exports endpoint caps at 10,000 rows. Use Reports > Export > 'Email me the full export' (or /v1/exports/async), which has no row limit. I've confir\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 3 steps, found root cause 'CSV export silently truncates at 10,000 rows', verified FIX-EXPORT-ASYNC.",
+    "plan": "1. context_search -> 2 memories, 1 doc chunks\n2. kb_search: Exports doc: sync endpoint returns up to 10,000 rows; async has no limit.\n3. inspect_export_job: Export job exp_88 returned 10,000 rows; que\u2026",
+    "metadata": "{\"ticket\": \"T-003\", \"path\": \"investigate\", \"tool_steps\": 4, \"llm_calls\": 5, \"prompt_tokens\": 9633, \"fix_code\": \"FIX-EXPORT-ASYNC\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 315,
+   "args": {
+    "conversation_id": "c8e3e8800f2740c8b15e40d2d194eff2",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 9633,
+    "output_tokens": 70,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 282,
+   "args": {
+    "title": "T-004 Renewals from Danish and Swedish customers keep ",
+    "metadata": "{\"ticket\": \"T-004\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1474,
+   "args": {
+    "query": "Renewals from Danish and Swedish customers keep failing at the 3-D Secure step, payment times out.",
+    "conversation_id": "18eab02453ad4eb78e845145675e42fb",
+    "limit": 5,
+    "prompt": "Ticket T-004: Renewals from Danish and Swedish customers keep failing at the 3-D Secure step, payment times out.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 235,
+   "args": {
+    "conversation_id": "18eab02453ad4eb78e845145675e42fb",
+    "input": "Renewals from Danish and Swedish customers keep failing at the 3-D Secure step, payment times out.",
+    "output": "Hi Sofia, thanks for the details. Switch the SCA retry policy to version 2 (Settings > Payments > Authentication). Nordbank-issued cards answer 3-D Secure challenges after the 10-minute window; v2 add\u2026",
+    "reasoning": "Shared memory a5f9c29a (score 0.61, approved by support-lead) matched the symptom; its condition held on this account, FIX-SCA-V2 was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 3 memories, 0 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.61); check condition -> holds\n3. apply FIX-SCA-V2 -> verification passed",
+    "metadata": "{\"ticket\": \"T-004\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 829, \"fix_code\": \"FIX-SCA-V2\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 287,
+   "args": {
+    "conversation_id": "18eab02453ad4eb78e845145675e42fb",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 829,
+    "output_tokens": 73,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 302,
+   "args": {
+    "title": "T-005 Customers on iPhone can't log into our billing p",
+    "metadata": "{\"ticket\": \"T-005\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1309,
+   "args": {
+    "query": "Customers on iPhone can't log into our billing portal, it keeps sending them back to the login page.",
+    "conversation_id": "221910aecb844d3b9c4e6c5c016345eb",
+    "limit": 5,
+    "prompt": "Ticket T-005: Customers on iPhone can't log into our billing portal, it keeps sending them back to the login page.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 329,
+   "args": {
+    "title": "review T-005",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_add",
+   "ms": 552,
+   "args": {
+    "text": "Support fix [FIX-FIRSTPARTY-DOMAIN] Customer portal sign-in loops in Safari. Applies when: sign-in loops only in Safari (or with third-party cookies blocked) on a custom portal domain. Root cause and \u2026",
+    "conversation_id": "25fa6d92e3a04170a937639cd28c3a6a",
+    "metadata": "{\"ticket\": \"T-005\", \"verified\": true, \"found_by\": \"resolver-alpha\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 266,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_get_by_id",
+   "ms": 772,
+   "args": {
+    "memory_id": "8d96e191-761c-42ce-8bed-3a39fde1e1ac",
+    "conversation_id": "91536cc8761f45769d1b2c37a68a395a",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 274,
+   "args": {
+    "title": "review T-005 FIX-FIRSTPARTY-DOMAIN",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 531,
+   "args": {
+    "text": "Support fix [FIX-FIRSTPARTY-DOMAIN] Customer portal sign-in loops in Safari. Applies when: sign-in loops only in Safari (or with third-party cookies blocked) on a custom portal domain. Root cause and \u2026",
+    "conversation_id": "7a6c1be78d3f46f9a6244f7b7ae4282d",
+    "metadata": "{\"fix_code\": \"FIX-FIRSTPARTY-DOMAIN\", \"source_ticket\": \"T-005\", \"found_by\": \"resolver-alpha\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_delete_by_id",
+   "ms": 1250,
+   "args": {
+    "memory_id": "8d96e191-761c-42ce-8bed-3a39fde1e1ac",
+    "conversation_id": "7a6c1be78d3f46f9a6244f7b7ae4282d",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 771,
+   "args": {
+    "conversation_id": "7a6c1be78d3f46f9a6244f7b7ae4282d",
+    "input": "Review request: FIX-FIRSTPARTY-DOMAIN on T-005",
+    "output": "Approved FIX-FIRSTPARTY-DOMAIN from resolver-alpha: verified on T-005; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 255,
+   "args": {
+    "conversation_id": "221910aecb844d3b9c4e6c5c016345eb",
+    "input": "Customers on iPhone can't log into our billing portal, it keeps sending them back to the login page.",
+    "output": "Hi Tomas, thanks for the details. Safari blocks the third-party session cookie on auth.lumenbilling.com when the portal runs on a custom domain. Configure a first-party auth domain (Settings > Portal \u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 7 steps, found root cause 'Customer portal sign-in loops in Safari', verified FIX-FIRSTPARTY-DOMAIN.",
+    "plan": "1. context_search -> 4 memories, 0 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.29); check condition -> not met, skip\n3. memory ece579eb suggests FIX-WH-SECRET (score 0.27); check condit\u2026",
+    "metadata": "{\"ticket\": \"T-005\", \"path\": \"investigate\", \"tool_steps\": 8, \"llm_calls\": 7, \"prompt_tokens\": 23626, \"fix_code\": \"FIX-FIRSTPARTY-DOMAIN\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 302,
+   "args": {
+    "conversation_id": "221910aecb844d3b9c4e6c5c016345eb",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 23626,
+    "output_tokens": 70,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 261,
+   "args": {
+    "title": "T-006 Our German customer received an invoice in dolla",
+    "metadata": "{\"ticket\": \"T-006\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 2044,
+   "args": {
+    "query": "Our German customer received an invoice in dollars instead of euros.",
+    "conversation_id": "fdd001bff29547c699d8bcb02c966227",
+    "limit": 5,
+    "prompt": "Ticket T-006: Our German customer received an invoice in dollars instead of euros.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 320,
+   "args": {
+    "title": "review T-006",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_add",
+   "ms": 568,
+   "args": {
+    "text": "Support fix [FIX-CUSTOMER-CURRENCY] Invoice PDF shows the wrong currency. Applies when: a customer's invoice is in the workspace default currency instead of the customer's own. Root cause and fix: The\u2026",
+    "conversation_id": "43808b2c753e448cb594901c8d827333",
+    "metadata": "{\"ticket\": \"T-006\", \"verified\": true, \"found_by\": \"resolver-bravo\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 311,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_get_by_id",
+   "ms": 736,
+   "args": {
+    "memory_id": "a170a967-442c-495f-b122-d27a5810a4c3",
+    "conversation_id": "067e8f9bec7b4d78bb379a664f0ed6aa",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 348,
+   "args": {
+    "title": "review T-006 FIX-CUSTOMER-CURRENCY",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 693,
+   "args": {
+    "text": "Support fix [FIX-CUSTOMER-CURRENCY] Invoice PDF shows the wrong currency. Applies when: a customer's invoice is in the workspace default currency instead of the customer's own. Root cause and fix: The\u2026",
+    "conversation_id": "98403bde58e5461abfecb0ee7256d470",
+    "metadata": "{\"fix_code\": \"FIX-CUSTOMER-CURRENCY\", \"source_ticket\": \"T-006\", \"found_by\": \"resolver-bravo\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_delete_by_id",
+   "ms": 1776,
+   "args": {
+    "memory_id": "a170a967-442c-495f-b122-d27a5810a4c3",
+    "conversation_id": "98403bde58e5461abfecb0ee7256d470",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 785,
+   "args": {
+    "conversation_id": "98403bde58e5461abfecb0ee7256d470",
+    "input": "Review request: FIX-CUSTOMER-CURRENCY on T-006",
+    "output": "Approved FIX-CUSTOMER-CURRENCY from resolver-bravo: verified on T-006; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 234,
+   "args": {
+    "conversation_id": "fdd001bff29547c699d8bcb02c966227",
+    "input": "Our German customer received an invoice in dollars instead of euros.",
+    "output": "Hi Mara, thanks for the details. The customer has no customer.currency set, so the invoice falls back to the workspace default. Set the customer's currency, then Invoices > More > Regenerate PDF. I've\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 4 steps, found root cause 'Invoice PDF shows the wrong currency', verified FIX-CUSTOMER-CURRENCY.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.27); check condition -> not met, skip\n3. kb_search: Invoices doc: customer currency when set, else workspa\u2026",
+    "metadata": "{\"ticket\": \"T-006\", \"path\": \"investigate\", \"tool_steps\": 5, \"llm_calls\": 5, \"prompt_tokens\": 10730, \"fix_code\": \"FIX-CUSTOMER-CURRENCY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 298,
+   "args": {
+    "conversation_id": "fdd001bff29547c699d8bcb02c966227",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 10730,
+    "output_tokens": 61,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 266,
+   "args": {
+    "title": "T-007 Webhook endpoint returns 400 for every event sin",
+    "metadata": "{\"ticket\": \"T-007\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1327,
+   "args": {
+    "query": "Webhook endpoint returns 400 for every event since about 9am, signature check fails.",
+    "conversation_id": "07367775b4ba4781a4b1474edad1cd2a",
+    "limit": 5,
+    "prompt": "Ticket T-007: Webhook endpoint returns 400 for every event since about 9am, signature check fails.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 230,
+   "args": {
+    "conversation_id": "07367775b4ba4781a4b1474edad1cd2a",
+    "input": "Webhook endpoint returns 400 for every event since about 9am, signature check fails.",
+    "output": "Hi Lucas, thanks for the details. The endpoint's signing secret was rolled in the dashboard but the merchant server still uses the old one. Copy the new secret from Developers > Webhooks > Endpoint an\u2026",
+    "reasoning": "Shared memory ece579eb (score 0.54, approved by support-lead) matched the symptom; its condition held on this account, FIX-WH-SECRET was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory ece579eb suggests FIX-WH-SECRET (score 0.54); check condition -> holds\n3. apply FIX-WH-SECRET -> verification passed",
+    "metadata": "{\"ticket\": \"T-007\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1288, \"fix_code\": \"FIX-WH-SECRET\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 313,
+   "args": {
+    "conversation_id": "07367775b4ba4781a4b1474edad1cd2a",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1288,
+    "output_tokens": 61,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 303,
+   "args": {
+    "title": "T-008 We upgraded to Growth last week but still get 42",
+    "metadata": "{\"ticket\": \"T-008\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1413,
+   "args": {
+    "query": "We upgraded to Growth last week but still get 429 Too Many Requests at about 25 requests per second.",
+    "conversation_id": "01d4f6e03abb48598c90a0f902270470",
+    "limit": 5,
+    "prompt": "Ticket T-008: We upgraded to Growth last week but still get 429 Too Many Requests at about 25 requests per second.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 322,
+   "args": {
+    "title": "review T-008",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_add",
+   "ms": 570,
+   "args": {
+    "text": "Support fix [FIX-ROLL-KEY] API returns 429 below the plan's limit after upgrading. Applies when: 429s arrive at the old plan's rate and X-Lumen-Limit shows the previous plan's limit. Root cause and fi\u2026",
+    "conversation_id": "c611f44fe58d4633ba8d9aa8f7c2b4fe",
+    "metadata": "{\"ticket\": \"T-008\", \"verified\": true, \"found_by\": \"resolver-bravo\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 321,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_get_by_id",
+   "ms": 761,
+   "args": {
+    "memory_id": "302c9a53-96c8-4859-a780-9882c7160708",
+    "conversation_id": "eaf4823760df482e9c24501b3d3300b3",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 314,
+   "args": {
+    "title": "review T-008 FIX-ROLL-KEY",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 564,
+   "args": {
+    "text": "Support fix [FIX-ROLL-KEY] API returns 429 below the plan's limit after upgrading. Applies when: 429s arrive at the old plan's rate and X-Lumen-Limit shows the previous plan's limit. Root cause and fi\u2026",
+    "conversation_id": "8e755b1e55ff41e2a29c0935c96c5f40",
+    "metadata": "{\"fix_code\": \"FIX-ROLL-KEY\", \"source_ticket\": \"T-008\", \"found_by\": \"resolver-bravo\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_delete_by_id",
+   "ms": 1298,
+   "args": {
+    "memory_id": "302c9a53-96c8-4859-a780-9882c7160708",
+    "conversation_id": "8e755b1e55ff41e2a29c0935c96c5f40",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 406,
+   "args": {
+    "conversation_id": "8e755b1e55ff41e2a29c0935c96c5f40",
+    "input": "Review request: FIX-ROLL-KEY on T-008",
+    "output": "Approved FIX-ROLL-KEY from resolver-bravo: verified on T-008; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 252,
+   "args": {
+    "conversation_id": "01d4f6e03abb48598c90a0f902270470",
+    "input": "We upgraded to Growth last week but still get 429 Too Many Requests at about 25 requests per second.",
+    "output": "Hi Jonas, thanks for the details. API keys cache the plan limits from when they were created. After an upgrade, roll the API key (Developers > API keys > Roll) so the new limit applies; the old key st\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 6 steps, found root cause 'API returns 429 below the plan's limit after upgrading', verified FIX-ROLL-KEY.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 09cc5a3a suggests FIX-EXPORT-ASYNC (score 0.28); check condition -> not met, skip\n3. memory ece579eb suggests FIX-WH-SECRET (score 0.26); check \u2026",
+    "metadata": "{\"ticket\": \"T-008\", \"path\": \"investigate\", \"tool_steps\": 7, \"llm_calls\": 5, \"prompt_tokens\": 11109, \"fix_code\": \"FIX-ROLL-KEY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 314,
+   "args": {
+    "conversation_id": "01d4f6e03abb48598c90a0f902270470",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 11109,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 340,
+   "args": {
+    "title": "T-009 The transactions export is missing everything af",
+    "metadata": "{\"ticket\": \"T-009\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1310,
+   "args": {
+    "query": "The transactions export is missing everything after mid-March, the file just ends.",
+    "conversation_id": "89524a21b5584c91bdf5dd4ed108ff40",
+    "limit": 5,
+    "prompt": "Ticket T-009: The transactions export is missing everything after mid-March, the file just ends.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 265,
+   "args": {
+    "conversation_id": "89524a21b5584c91bdf5dd4ed108ff40",
+    "input": "The transactions export is missing everything after mid-March, the file just ends.",
+    "output": "Hi Elin, thanks for the details. The synchronous /v1/exports endpoint caps at 10,000 rows. Use Reports > Export > 'Email me the full export' (or /v1/exports/async), which has no row limit. I've confir\u2026",
+    "reasoning": "Shared memory 09cc5a3a (score 0.48, approved by support-lead) matched the symptom; its condition held on this account, FIX-EXPORT-ASYNC was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 09cc5a3a suggests FIX-EXPORT-ASYNC (score 0.48); check condition -> holds\n3. apply FIX-EXPORT-ASYNC -> verification passed",
+    "metadata": "{\"ticket\": \"T-009\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 633, \"fix_code\": \"FIX-EXPORT-ASYNC\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 296,
+   "args": {
+    "conversation_id": "89524a21b5584c91bdf5dd4ed108ff40",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 633,
+    "output_tokens": 71,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 283,
+   "args": {
+    "title": "T-010 Our EU subscribers say the bank verification pop",
+    "metadata": "{\"ticket\": \"T-010\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1375,
+   "args": {
+    "query": "Our EU subscribers say the bank verification popup takes forever and then the payment fails.",
+    "conversation_id": "c5cff75074114f718e9a5d2458709db7",
+    "limit": 5,
+    "prompt": "Ticket T-010: Our EU subscribers say the bank verification popup takes forever and then the payment fails.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 231,
+   "args": {
+    "conversation_id": "c5cff75074114f718e9a5d2458709db7",
+    "input": "Our EU subscribers say the bank verification popup takes forever and then the payment fails.",
+    "output": "Hi Lucas, thanks for the details. Switch the SCA retry policy to version 2 (Settings > Payments > Authentication). Nordbank-issued cards answer 3-D Secure challenges after the 10-minute window; v2 add\u2026",
+    "reasoning": "Shared memory a5f9c29a (score 0.53, approved by support-lead) matched the symptom; its condition held on this account, FIX-SCA-V2 was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.53); check condition -> holds\n3. apply FIX-SCA-V2 -> verification passed",
+    "metadata": "{\"ticket\": \"T-010\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1075, \"fix_code\": \"FIX-SCA-V2\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 297,
+   "args": {
+    "conversation_id": "c5cff75074114f718e9a5d2458709db7",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1075,
+    "output_tokens": 73,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 279,
+   "args": {
+    "title": "T-011 Our team stopped getting push notifications on i",
+    "metadata": "{\"ticket\": \"T-011\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1545,
+   "args": {
+    "query": "Our team stopped getting push notifications on iPhone from the merchant app.",
+    "conversation_id": "fd5dc764ea70476d9c1a9cec5142560e",
+    "limit": 5,
+    "prompt": "Ticket T-011: Our team stopped getting push notifications on iPhone from the merchant app.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 290,
+   "args": {
+    "title": "review T-011",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_add",
+   "ms": 635,
+   "args": {
+    "text": "Support fix [FIX-APNS-P8] iOS push notifications stopped in the merchant app. Applies when: iOS pushes stop for everyone on the workspace while Android pushes still arrive. Root cause and fix: The upl\u2026",
+    "conversation_id": "663208e113bf432293dc78d7ece7a80a",
+    "metadata": "{\"ticket\": \"T-011\", \"verified\": true, \"found_by\": \"resolver-alpha\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 290,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_get_by_id",
+   "ms": 725,
+   "args": {
+    "memory_id": "f198ace5-159c-4c99-bad6-9d6814a2afa0",
+    "conversation_id": "1b375aac9b7440ea9d874f1607248d22",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 304,
+   "args": {
+    "title": "review T-011 FIX-APNS-P8",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 512,
+   "args": {
+    "text": "Support fix [FIX-APNS-P8] iOS push notifications stopped in the merchant app. Applies when: iOS pushes stop for everyone on the workspace while Android pushes still arrive. Root cause and fix: The upl\u2026",
+    "conversation_id": "bf7eef6eaa1b42e69c72080999afaa82",
+    "metadata": "{\"fix_code\": \"FIX-APNS-P8\", \"source_ticket\": \"T-011\", \"found_by\": \"resolver-alpha\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_delete_by_id",
+   "ms": 1793,
+   "args": {
+    "memory_id": "f198ace5-159c-4c99-bad6-9d6814a2afa0",
+    "conversation_id": "bf7eef6eaa1b42e69c72080999afaa82",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 737,
+   "args": {
+    "conversation_id": "bf7eef6eaa1b42e69c72080999afaa82",
+    "input": "Review request: FIX-APNS-P8 on T-011",
+    "output": "Approved FIX-APNS-P8 from resolver-alpha: verified on T-011; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 241,
+   "args": {
+    "conversation_id": "fd5dc764ea70476d9c1a9cec5142560e",
+    "input": "Our team stopped getting push notifications on iPhone from the merchant app.",
+    "output": "Hi Sofia, thanks for the details. The uploaded APNs certificate (.p12) expired. Upload a token-based APNs auth key (.p8) under Settings > Mobile; .p8 keys don't expire yearly. I've confirmed this reso\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 7 steps, found root cause 'iOS push notifications stopped in the merchant app', verified FIX-APNS-P8.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory ece579eb suggests FIX-WH-SECRET (score 0.30); check condition -> not met, skip\n3. memory 25d8a2b5 suggests FIX-FIRSTPARTY-DOMAIN (score 0.29); c\u2026",
+    "metadata": "{\"ticket\": \"T-011\", \"path\": \"investigate\", \"tool_steps\": 8, \"llm_calls\": 6, \"prompt_tokens\": 17351, \"fix_code\": \"FIX-APNS-P8\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 314,
+   "args": {
+    "conversation_id": "fd5dc764ea70476d9c1a9cec5142560e",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 17351,
+    "output_tokens": 63,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 341,
+   "args": {
+    "title": "T-012 Our daily revenue report used to arrive at 8:00,",
+    "metadata": "{\"ticket\": \"T-012\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1251,
+   "args": {
+    "query": "Our daily revenue report used to arrive at 8:00, now it comes at 9:00. Since late October.",
+    "conversation_id": "31bb831b315040f18b8cfc7a51fc1031",
+    "limit": 5,
+    "prompt": "Ticket T-012: Our daily revenue report used to arrive at 8:00, now it comes at 9:00. Since late October.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 299,
+   "args": {
+    "title": "escalation T-012",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 399,
+   "args": {
+    "conversation_id": "111529d43a76483bb78d04896dafa4ec",
+    "input": "Escalation from resolver-bravo on T-012: Our daily revenue report used to arrive at 8:00, now it comes at 9:00. Since late October. (8 steps, no root cause)",
+    "output": "The workspace time zone was stored as a fixed offset (UTC+01:00) instead of an IANA zone, so it doesn't follow daylight saving time. Set Settings > Workspace > Time zone to the IANA zone (e.g. Europe/\u2026",
+    "reasoning": "Known from experience with fixed-offset workspace time zones.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 638,
+   "args": {
+    "text": "Support fix [FIX-TZ-IANA] Scheduled report arrives an hour late since the DST change. Applies when: scheduled reports shift by exactly one hour after a daylight-saving change. Root cause and fix: The \u2026",
+    "conversation_id": "111529d43a76483bb78d04896dafa4ec",
+    "metadata": "{\"fix_code\": \"FIX-TZ-IANA\", \"source_ticket\": \"T-012\", \"found_by\": \"support-lead\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 253,
+   "args": {
+    "conversation_id": "31bb831b315040f18b8cfc7a51fc1031",
+    "input": "Our daily revenue report used to arrive at 8:00, now it comes at 9:00. Since late October.",
+    "output": "Hi Mara, thanks for the details. The workspace time zone was stored as a fixed offset (UTC+01:00) instead of an IANA zone, so it doesn't follow daylight saving time. Set Settings > Workspace > Time zo\u2026",
+    "reasoning": "8 investigation steps without a root cause; escalated to the support lead, whose fix FIX-TZ-IANA verified and is now shared memory.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 4d8cc3b4 suggests FIX-CUSTOMER-CURRENCY (score 0.37); check condition -> not met, skip\n3. memory 9c4913ff suggests FIX-WH-SECRET (score 0.34); c\u2026",
+    "metadata": "{\"ticket\": \"T-012\", \"path\": \"escalate\", \"tool_steps\": 11, \"llm_calls\": 9, \"prompt_tokens\": 40285, \"fix_code\": \"FIX-TZ-IANA\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 335,
+   "args": {
+    "conversation_id": "31bb831b315040f18b8cfc7a51fc1031",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 40285,
+    "output_tokens": 81,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 326,
+   "args": {
+    "title": "T-013 Some webhooks fail signature verification, other",
+    "metadata": "{\"ticket\": \"T-013\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1315,
+   "args": {
+    "query": "Some webhooks fail signature verification, others pass. Small ping events work, invoice events fail.",
+    "conversation_id": "3171f2b168b34d3f9f7a135b37a5a2a4",
+    "limit": 5,
+    "prompt": "Ticket T-013: Some webhooks fail signature verification, others pass. Small ping events work, invoice events fail.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 375,
+   "args": {
+    "title": "review T-013",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_add",
+   "ms": 516,
+   "args": {
+    "text": "Support fix [FIX-WH-RAWBODY] Webhook signature fails because the body is re-serialised. Applies when: signature checks fail on some or all webhooks while the secret fingerprint matches the current sec\u2026",
+    "conversation_id": "4bcf957e192c4a0ca8b8dc22b7828ced",
+    "metadata": "{\"ticket\": \"T-013\", \"verified\": true, \"found_by\": \"resolver-alpha\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 360,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_get_by_id",
+   "ms": 722,
+   "args": {
+    "memory_id": "bc8d4ca7-6dda-4a3a-8e0c-c070647b4e0e",
+    "conversation_id": "65f3a6bbd5d548c492e4cc4d5715a7fe",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 291,
+   "args": {
+    "title": "review T-013 FIX-WH-RAWBODY",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 516,
+   "args": {
+    "text": "Support fix [FIX-WH-RAWBODY] Webhook signature fails because the body is re-serialised. Applies when: signature checks fail on some or all webhooks while the secret fingerprint matches the current sec\u2026",
+    "conversation_id": "2b1638cb9f08480b8c9d2b12adbd07f6",
+    "metadata": "{\"fix_code\": \"FIX-WH-RAWBODY\", \"source_ticket\": \"T-013\", \"found_by\": \"resolver-alpha\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "memory_delete_by_id",
+   "ms": 1324,
+   "args": {
+    "memory_id": "bc8d4ca7-6dda-4a3a-8e0c-c070647b4e0e",
+    "conversation_id": "2b1638cb9f08480b8c9d2b12adbd07f6",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_get_by_id",
+   "ms": 761,
+   "args": {
+    "memory_id": "ece579eb-d09b-4e95-a798-9ea715d2995b",
+    "conversation_id": "2b1638cb9f08480b8c9d2b12adbd07f6",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_update",
+   "ms": 7151,
+   "args": {
+    "memory_id": "ece579eb-d09b-4e95-a798-9ea715d2995b",
+    "text": "Support fix [FIX-WH-SECRET] Webhook signature verification fails after secret rotation. Applies when: every webhook fails signature checks starting right after a 'Roll secret' event in the audit log. \u2026",
+    "conversation_id": "2b1638cb9f08480b8c9d2b12adbd07f6",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 423,
+   "args": {
+    "conversation_id": "2b1638cb9f08480b8c9d2b12adbd07f6",
+    "input": "Review request: FIX-WH-RAWBODY on T-013",
+    "output": "Approved FIX-WH-RAWBODY from resolver-alpha: verified on T-013; redacted customer email; saved as shared memory. Narrowed memory ece579eb that was misapplied.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 242,
+   "args": {
+    "conversation_id": "3171f2b168b34d3f9f7a135b37a5a2a4",
+    "input": "Some webhooks fail signature verification, others pass. Small ping events work, invoice events fail.",
+    "output": "Hi Jonas, thanks for the details. The merchant's framework parses and re-serialises the JSON before verifying, which changes whitespace and key order. Verify the signature against the raw request byte\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 8 steps, found root cause 'Webhook signature fails because the body is re-serialised', verified FIX-WH-RAWBODY.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory ece579eb suggests FIX-WH-SECRET (score 0.55); check condition -> not met, skip\n3. memory 012948a2 suggests FIX-APNS-P8 (score 0.32); check condi\u2026",
+    "metadata": "{\"ticket\": \"T-013\", \"path\": \"investigate\", \"tool_steps\": 9, \"llm_calls\": 7, \"prompt_tokens\": 26201, \"fix_code\": \"FIX-WH-RAWBODY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 334,
+   "args": {
+    "conversation_id": "3171f2b168b34d3f9f7a135b37a5a2a4",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 26201,
+    "output_tokens": 67,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 333,
+   "args": {
+    "title": "T-014 Portal login loops forever in Safari. Chrome wor",
+    "metadata": "{\"ticket\": \"T-014\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1626,
+   "args": {
+    "query": "Portal login loops forever in Safari. Chrome works.",
+    "conversation_id": "39226c73090d4428bee050f45faacaf8",
+    "limit": 5,
+    "prompt": "Ticket T-014: Portal login loops forever in Safari. Chrome works.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 258,
+   "args": {
+    "conversation_id": "39226c73090d4428bee050f45faacaf8",
+    "input": "Portal login loops forever in Safari. Chrome works.",
+    "output": "Hi Amara, thanks for the details. Safari blocks the third-party session cookie on auth.lumenbilling.com when the portal runs on a custom domain. Configure a first-party auth domain (Settings > Portal \u2026",
+    "reasoning": "Shared memory 25d8a2b5 (score 0.57, approved by support-lead) matched the symptom; its condition held on this account, FIX-FIRSTPARTY-DOMAIN was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 25d8a2b5 suggests FIX-FIRSTPARTY-DOMAIN (score 0.57); check condition -> holds\n3. apply FIX-FIRSTPARTY-DOMAIN -> verification passed",
+    "metadata": "{\"ticket\": \"T-014\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1315, \"fix_code\": \"FIX-FIRSTPARTY-DOMAIN\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 313,
+   "args": {
+    "conversation_id": "39226c73090d4428bee050f45faacaf8",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1315,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 314,
+   "args": {
+    "title": "T-015 Invoice PDF shows USD but this customer pays in ",
+    "metadata": "{\"ticket\": \"T-015\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1408,
+   "args": {
+    "query": "Invoice PDF shows USD but this customer pays in GBP.",
+    "conversation_id": "9021aaf97ef04f9fbdd97e3b44988895",
+    "limit": 5,
+    "prompt": "Ticket T-015: Invoice PDF shows USD but this customer pays in GBP.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 263,
+   "args": {
+    "conversation_id": "9021aaf97ef04f9fbdd97e3b44988895",
+    "input": "Invoice PDF shows USD but this customer pays in GBP.",
+    "output": "Hi Kenji, thanks for the details. The customer has no customer.currency set, so the invoice falls back to the workspace default. Set the customer's currency, then Invoices > More > Regenerate PDF. I'v\u2026",
+    "reasoning": "Shared memory 44784039 (score 0.58, approved by support-lead) matched the symptom; its condition held on this account, FIX-CUSTOMER-CURRENCY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 44784039 suggests FIX-CUSTOMER-CURRENCY (score 0.58); check condition -> holds\n3. apply FIX-CUSTOMER-CURRENCY -> verification passed",
+    "metadata": "{\"ticket\": \"T-015\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1078, \"fix_code\": \"FIX-CUSTOMER-CURRENCY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 320,
+   "args": {
+    "conversation_id": "9021aaf97ef04f9fbdd97e3b44988895",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1078,
+    "output_tokens": 61,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 339,
+   "args": {
+    "title": "T-016 A refund to a customer who paid by SEPA has been",
+    "metadata": "{\"ticket\": \"T-016\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 2488,
+   "args": {
+    "query": "A refund to a customer who paid by SEPA has been pending for 9 days.",
+    "conversation_id": "d7985b75387b48e59482987b7beb6460",
+    "limit": 5,
+    "prompt": "Ticket T-016: A refund to a customer who paid by SEPA has been pending for 9 days.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 313,
+   "args": {
+    "title": "review T-016",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_add",
+   "ms": 581,
+   "args": {
+    "text": "Support fix [FIX-SEPA-IBAN] SEPA refund stuck in pending. Applies when: a SEPA Direct Debit refund has been pending for more than 7 days. Root cause and fix: SEPA Direct Debit refunds go out by bank t\u2026",
+    "conversation_id": "3cc32a7ea35742a1b80cd7ebf1fe8ba6",
+    "metadata": "{\"ticket\": \"T-016\", \"verified\": true, \"found_by\": \"resolver-bravo\", \"status\": \"pending_review\"}",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 296,
+   "args": {
+    "title": "lead reads inbox",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_get_by_id",
+   "ms": 741,
+   "args": {
+    "memory_id": "95cefbd2-01d1-474b-87b8-ed9d21df75f6",
+    "conversation_id": "b426234ad2824df9b11afdc4224d5dc7",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_create",
+   "ms": 331,
+   "args": {
+    "title": "review T-016 FIX-SEPA-IBAN",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "memory_add",
+   "ms": 506,
+   "args": {
+    "text": "Support fix [FIX-SEPA-IBAN] SEPA refund stuck in pending. Applies when: a SEPA Direct Debit refund has been pending for more than 7 days. Root cause and fix: SEPA Direct Debit refunds go out by bank t\u2026",
+    "conversation_id": "e043a478ca584b4dbb2a561b3a9e6f4c",
+    "metadata": "{\"fix_code\": \"FIX-SEPA-IBAN\", \"source_ticket\": \"T-016\", \"found_by\": \"resolver-bravo\", \"approved_by\": \"support-lead\", \"verified\": true}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "memory_delete_by_id",
+   "ms": 1281,
+   "args": {
+    "memory_id": "95cefbd2-01d1-474b-87b8-ed9d21df75f6",
+    "conversation_id": "e043a478ca584b4dbb2a561b3a9e6f4c",
+    "datapack_id": "82775be1-277e-412c-bce4-7166c4dda24f",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:support-lead",
+   "tool": "conversation_add_message",
+   "ms": 730,
+   "args": {
+    "conversation_id": "e043a478ca584b4dbb2a561b3a9e6f4c",
+    "input": "Review request: FIX-SEPA-IBAN on T-016",
+    "output": "Approved FIX-SEPA-IBAN from resolver-bravo: verified on T-016; redacted customer email; saved as shared memory.",
+    "reasoning": "Support policy rule 3: only verified, approved fixes become shared memory; customer PII never enters shared memory.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:support-lead"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 270,
+   "args": {
+    "conversation_id": "d7985b75387b48e59482987b7beb6460",
+    "input": "A refund to a customer who paid by SEPA has been pending for 9 days.",
+    "output": "Hi Kenji, thanks for the details. SEPA Direct Debit refunds go out by bank transfer and need the customer's IBAN on file. Ask the customer for the IBAN via the secure portal form, add it to the custom\u2026",
+    "reasoning": "No verified fix in shared memory matched; investigated 7 steps, found root cause 'SEPA refund stuck in pending', verified FIX-SEPA-IBAN.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.37); check condition -> not met, skip\n3. memory 4d8cc3b4 suggests FIX-CUSTOMER-CURRENCY (score 0.34); chec\u2026",
+    "metadata": "{\"ticket\": \"T-016\", \"path\": \"investigate\", \"tool_steps\": 8, \"llm_calls\": 6, \"prompt_tokens\": 16341, \"fix_code\": \"FIX-SEPA-IBAN\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 301,
+   "args": {
+    "conversation_id": "d7985b75387b48e59482987b7beb6460",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 16341,
+    "output_tokens": 73,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 367,
+   "args": {
+    "title": "T-017 Getting rate limited way below 100 rps after our",
+    "metadata": "{\"ticket\": \"T-017\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1890,
+   "args": {
+    "query": "Getting rate limited way below 100 rps after our plan upgrade.",
+    "conversation_id": "77febdb113764542820e4e8f6eadf5c9",
+    "limit": 5,
+    "prompt": "Ticket T-017: Getting rate limited way below 100 rps after our plan upgrade.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 238,
+   "args": {
+    "conversation_id": "77febdb113764542820e4e8f6eadf5c9",
+    "input": "Getting rate limited way below 100 rps after our plan upgrade.",
+    "output": "Hi Elin, thanks for the details. API keys cache the plan limits from when they were created. After an upgrade, roll the API key (Developers > API keys > Roll) so the new limit applies; the old key sta\u2026",
+    "reasoning": "Shared memory 8a259527 (score 0.52, approved by support-lead) matched the symptom; its condition held on this account, FIX-ROLL-KEY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 8a259527 suggests FIX-ROLL-KEY (score 0.52); check condition -> holds\n3. apply FIX-ROLL-KEY -> verification passed",
+    "metadata": "{\"ticket\": \"T-017\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 864, \"fix_code\": \"FIX-ROLL-KEY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 327,
+   "args": {
+    "conversation_id": "77febdb113764542820e4e8f6eadf5c9",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 864,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 353,
+   "args": {
+    "title": "T-018 Our server rejects every Lumen webhook now: 'No ",
+    "metadata": "{\"ticket\": \"T-018\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1405,
+   "args": {
+    "query": "Our server rejects every Lumen webhook now: 'No signatures found matching the expected signature'.",
+    "conversation_id": "3d74f662222b4de5acbd94608dc90676",
+    "limit": 5,
+    "prompt": "Ticket T-018: Our server rejects every Lumen webhook now: 'No signatures found matching the expected signature'.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 262,
+   "args": {
+    "conversation_id": "3d74f662222b4de5acbd94608dc90676",
+    "input": "Our server rejects every Lumen webhook now: 'No signatures found matching the expected signature'.",
+    "output": "Hi Lucas, thanks for the details. The endpoint's signing secret was rolled in the dashboard but the merchant server still uses the old one. Copy the new secret from Developers > Webhooks > Endpoint an\u2026",
+    "reasoning": "Shared memory ece579eb (score 0.57, approved by support-lead) matched the symptom; its condition held on this account, FIX-WH-SECRET was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory ece579eb suggests FIX-WH-SECRET (score 0.57); check condition -> holds\n3. apply FIX-WH-SECRET -> verification passed",
+    "metadata": "{\"ticket\": \"T-018\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1514, \"fix_code\": \"FIX-WH-SECRET\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 311,
+   "args": {
+    "conversation_id": "3d74f662222b4de5acbd94608dc90676",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1514,
+    "output_tokens": 62,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 281,
+   "args": {
+    "title": "T-019 The scheduled weekly report is one hour late eve",
+    "metadata": "{\"ticket\": \"T-019\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1544,
+   "args": {
+    "query": "The scheduled weekly report is one hour late ever since the clocks changed.",
+    "conversation_id": "410c7fc1bfd5474a9ddff02ee077b92a",
+    "limit": 5,
+    "prompt": "Ticket T-019: The scheduled weekly report is one hour late ever since the clocks changed.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 234,
+   "args": {
+    "conversation_id": "410c7fc1bfd5474a9ddff02ee077b92a",
+    "input": "The scheduled weekly report is one hour late ever since the clocks changed.",
+    "output": "Hi Sofia, thanks for the details. The workspace time zone was stored as a fixed offset (UTC+01:00) instead of an IANA zone, so it doesn't follow daylight saving time. Set Settings > Workspace > Time z\u2026",
+    "reasoning": "Shared memory d7578ddd (score 0.60, approved by support-lead) matched the symptom; its condition held on this account, FIX-TZ-IANA was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory d7578ddd suggests FIX-TZ-IANA (score 0.60); check condition -> holds\n3. apply FIX-TZ-IANA -> verification passed",
+    "metadata": "{\"ticket\": \"T-019\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 672, \"fix_code\": \"FIX-TZ-IANA\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 320,
+   "args": {
+    "conversation_id": "410c7fc1bfd5474a9ddff02ee077b92a",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 672,
+    "output_tokens": 80,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 333,
+   "args": {
+    "title": "T-020 Exported customers list only has 10000 lines, we",
+    "metadata": "{\"ticket\": \"T-020\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1284,
+   "args": {
+    "query": "Exported customers list only has 10000 lines, we have 23k customers.",
+    "conversation_id": "02a3c2c5d09048b78b1ed9a7873ec625",
+    "limit": 5,
+    "prompt": "Ticket T-020: Exported customers list only has 10000 lines, we have 23k customers.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 264,
+   "args": {
+    "conversation_id": "02a3c2c5d09048b78b1ed9a7873ec625",
+    "input": "Exported customers list only has 10000 lines, we have 23k customers.",
+    "output": "Hi Priya, thanks for the details. The synchronous /v1/exports endpoint caps at 10,000 rows. Use Reports > Export > 'Email me the full export' (or /v1/exports/async), which has no row limit. I've confi\u2026",
+    "reasoning": "Shared memory 09cc5a3a (score 0.58, approved by support-lead) matched the symptom; its condition held on this account, FIX-EXPORT-ASYNC was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 09cc5a3a suggests FIX-EXPORT-ASYNC (score 0.58); check condition -> holds\n3. apply FIX-EXPORT-ASYNC -> verification passed",
+    "metadata": "{\"ticket\": \"T-020\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 985, \"fix_code\": \"FIX-EXPORT-ASYNC\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 308,
+   "args": {
+    "conversation_id": "02a3c2c5d09048b78b1ed9a7873ec625",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 985,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 310,
+   "args": {
+    "title": "T-021 Webhook signatures fail intermittently for us - ",
+    "metadata": "{\"ticket\": \"T-021\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1443,
+   "args": {
+    "query": "Webhook signatures fail intermittently for us - we haven't rotated anything in months.",
+    "conversation_id": "b0e7fc358ab54b66b8ff373dd8fd0527",
+    "limit": 5,
+    "prompt": "Ticket T-021: Webhook signatures fail intermittently for us - we haven't rotated anything in months.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 257,
+   "args": {
+    "conversation_id": "b0e7fc358ab54b66b8ff373dd8fd0527",
+    "input": "Webhook signatures fail intermittently for us - we haven't rotated anything in months.",
+    "output": "Hi Aiko, thanks for the details. The merchant's framework parses and re-serialises the JSON before verifying, which changes whitespace and key order. Verify the signature against the raw request bytes\u2026",
+    "reasoning": "Shared memory a3ad3111 (score 0.58, approved by support-lead) matched the symptom; its condition held on this account, FIX-WH-RAWBODY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory ece579eb suggests FIX-WH-SECRET (score 0.73); check condition -> not met, skip\n3. memory a3ad3111 suggests FIX-WH-RAWBODY (score 0.58); check co\u2026",
+    "metadata": "{\"ticket\": \"T-021\", \"path\": \"reuse\", \"tool_steps\": 3, \"llm_calls\": 2, \"prompt_tokens\": 1404, \"fix_code\": \"FIX-WH-RAWBODY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 313,
+   "args": {
+    "conversation_id": "b0e7fc358ab54b66b8ff373dd8fd0527",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1404,
+    "output_tokens": 68,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 352,
+   "args": {
+    "title": "T-022 Checkout failing for some cards from the Nordics",
+    "metadata": "{\"ticket\": \"T-022\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1286,
+   "args": {
+    "query": "Checkout failing for some cards from the Nordics - error authentication_timeout on the attempt.",
+    "conversation_id": "4874130affd340b38ad00f9f199977a7",
+    "limit": 5,
+    "prompt": "Ticket T-022: Checkout failing for some cards from the Nordics - error authentication_timeout on the attempt.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 302,
+   "args": {
+    "conversation_id": "4874130affd340b38ad00f9f199977a7",
+    "input": "Checkout failing for some cards from the Nordics - error authentication_timeout on the attempt.",
+    "output": "Hi Jonas, thanks for the details. Switch the SCA retry policy to version 2 (Settings > Payments > Authentication). Nordbank-issued cards answer 3-D Secure challenges after the 10-minute window; v2 add\u2026",
+    "reasoning": "Shared memory a5f9c29a (score 0.69, approved by support-lead) matched the symptom; its condition held on this account, FIX-SCA-V2 was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.69); check condition -> holds\n3. apply FIX-SCA-V2 -> verification passed",
+    "metadata": "{\"ticket\": \"T-022\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1323, \"fix_code\": \"FIX-SCA-V2\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 307,
+   "args": {
+    "conversation_id": "4874130affd340b38ad00f9f199977a7",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1323,
+    "output_tokens": 73,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 355,
+   "args": {
+    "title": "T-023 iOS app notifications for failed payments stoppe",
+    "metadata": "{\"ticket\": \"T-023\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1307,
+   "args": {
+    "query": "iOS app notifications for failed payments stopped a few days ago, Android still works.",
+    "conversation_id": "424a42e7912d462c99e73c8fd7b159bc",
+    "limit": 5,
+    "prompt": "Ticket T-023: iOS app notifications for failed payments stopped a few days ago, Android still works.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 262,
+   "args": {
+    "conversation_id": "424a42e7912d462c99e73c8fd7b159bc",
+    "input": "iOS app notifications for failed payments stopped a few days ago, Android still works.",
+    "output": "Hi Priya, thanks for the details. The uploaded APNs certificate (.p12) expired. Upload a token-based APNs auth key (.p8) under Settings > Mobile; .p8 keys don't expire yearly. I've confirmed this reso\u2026",
+    "reasoning": "Shared memory 012948a2 (score 0.56, approved by support-lead) matched the symptom; its condition held on this account, FIX-APNS-P8 was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory 012948a2 suggests FIX-APNS-P8 (score 0.56); check condition -> holds\n3. apply FIX-APNS-P8 -> verification passed",
+    "metadata": "{\"ticket\": \"T-023\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1073, \"fix_code\": \"FIX-APNS-P8\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 338,
+   "args": {
+    "conversation_id": "424a42e7912d462c99e73c8fd7b159bc",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1073,
+    "output_tokens": 64,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 324,
+   "args": {
+    "title": "T-024 Mac users stuck in a redirect loop on billing.ou",
+    "metadata": "{\"ticket\": \"T-024\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1530,
+   "args": {
+    "query": "Mac users stuck in a redirect loop on billing.ourdomain.com when they sign in.",
+    "conversation_id": "680a18140b684004a3eac2a7bda1b145",
+    "limit": 5,
+    "prompt": "Ticket T-024: Mac users stuck in a redirect loop on billing.ourdomain.com when they sign in.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 248,
+   "args": {
+    "conversation_id": "680a18140b684004a3eac2a7bda1b145",
+    "input": "Mac users stuck in a redirect loop on billing.ourdomain.com when they sign in.",
+    "output": "Hi Amara, thanks for the details. Safari blocks the third-party session cookie on auth.lumenbilling.com when the portal runs on a custom domain. Configure a first-party auth domain (Settings > Portal \u2026",
+    "reasoning": "Shared memory 25d8a2b5 (score 0.53, approved by support-lead) matched the symptom; its condition held on this account, FIX-FIRSTPARTY-DOMAIN was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 25d8a2b5 suggests FIX-FIRSTPARTY-DOMAIN (score 0.53); check condition -> holds\n3. apply FIX-FIRSTPARTY-DOMAIN -> verification passed",
+    "metadata": "{\"ticket\": \"T-024\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1067, \"fix_code\": \"FIX-FIRSTPARTY-DOMAIN\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 330,
+   "args": {
+    "conversation_id": "680a18140b684004a3eac2a7bda1b145",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1067,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 318,
+   "args": {
+    "title": "T-025 Wrong currency on the invoice for one of our Fre",
+    "metadata": "{\"ticket\": \"T-025\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1309,
+   "args": {
+    "query": "Wrong currency on the invoice for one of our French clients, it should be EUR.",
+    "conversation_id": "244c6c2a49d04f88804edbaf27394ffa",
+    "limit": 5,
+    "prompt": "Ticket T-025: Wrong currency on the invoice for one of our French clients, it should be EUR.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 277,
+   "args": {
+    "conversation_id": "244c6c2a49d04f88804edbaf27394ffa",
+    "input": "Wrong currency on the invoice for one of our French clients, it should be EUR.",
+    "output": "Hi Jonas, thanks for the details. The customer has no customer.currency set, so the invoice falls back to the workspace default. Set the customer's currency, then Invoices > More > Regenerate PDF. I'v\u2026",
+    "reasoning": "Shared memory 44784039 (score 0.54, approved by support-lead) matched the symptom; its condition held on this account, FIX-CUSTOMER-CURRENCY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 44784039 suggests FIX-CUSTOMER-CURRENCY (score 0.54); check condition -> holds\n3. apply FIX-CUSTOMER-CURRENCY -> verification passed",
+    "metadata": "{\"ticket\": \"T-025\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 922, \"fix_code\": \"FIX-CUSTOMER-CURRENCY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 329,
+   "args": {
+    "conversation_id": "244c6c2a49d04f88804edbaf27394ffa",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 922,
+    "output_tokens": 60,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 296,
+   "args": {
+    "title": "T-026 SEPA refund still not received by the customer a",
+    "metadata": "{\"ticket\": \"T-026\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1352,
+   "args": {
+    "query": "SEPA refund still not received by the customer after two weeks, status pending.",
+    "conversation_id": "5b071d5e1d1347058237fb71b31ebcb9",
+    "limit": 5,
+    "prompt": "Ticket T-026: SEPA refund still not received by the customer after two weeks, status pending.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 251,
+   "args": {
+    "conversation_id": "5b071d5e1d1347058237fb71b31ebcb9",
+    "input": "SEPA refund still not received by the customer after two weeks, status pending.",
+    "output": "Hi Kenji, thanks for the details. SEPA Direct Debit refunds go out by bank transfer and need the customer's IBAN on file. Ask the customer for the IBAN via the secure portal form, add it to the custom\u2026",
+    "reasoning": "Shared memory 5d070566 (score 0.63, approved by support-lead) matched the symptom; its condition held on this account, FIX-SEPA-IBAN was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory 5d070566 suggests FIX-SEPA-IBAN (score 0.63); check condition -> holds\n3. apply FIX-SEPA-IBAN -> verification passed",
+    "metadata": "{\"ticket\": \"T-026\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 896, \"fix_code\": \"FIX-SEPA-IBAN\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 325,
+   "args": {
+    "conversation_id": "5b071d5e1d1347058237fb71b31ebcb9",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 896,
+    "output_tokens": 73,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 319,
+   "args": {
+    "title": "T-027 429 errors on our sync job even though we're on ",
+    "metadata": "{\"ticket\": \"T-027\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1489,
+   "args": {
+    "query": "429 errors on our sync job even though we're on the bigger plan now.",
+    "conversation_id": "e9e635879dcd4bfa92c5dca1cbaa43a6",
+    "limit": 5,
+    "prompt": "Ticket T-027: 429 errors on our sync job even though we're on the bigger plan now.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 265,
+   "args": {
+    "conversation_id": "e9e635879dcd4bfa92c5dca1cbaa43a6",
+    "input": "429 errors on our sync job even though we're on the bigger plan now.",
+    "output": "Hi Lucas, thanks for the details. API keys cache the plan limits from when they were created. After an upgrade, roll the API key (Developers > API keys > Roll) so the new limit applies; the old key st\u2026",
+    "reasoning": "Shared memory 8a259527 (score 0.48, approved by support-lead) matched the symptom; its condition held on this account, FIX-ROLL-KEY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 8a259527 suggests FIX-ROLL-KEY (score 0.48); check condition -> holds\n3. apply FIX-ROLL-KEY -> verification passed",
+    "metadata": "{\"ticket\": \"T-027\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1074, \"fix_code\": \"FIX-ROLL-KEY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 330,
+   "args": {
+    "conversation_id": "e9e635879dcd4bfa92c5dca1cbaa43a6",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1074,
+    "output_tokens": 71,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 310,
+   "args": {
+    "title": "T-028 Invalid signature on invoice.paid webhooks but c",
+    "metadata": "{\"ticket\": \"T-028\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1713,
+   "args": {
+    "query": "Invalid signature on invoice.paid webhooks but customer.created ones verify fine. Secret is correct.",
+    "conversation_id": "9f7da315fbf14a94868d20b5c335f97a",
+    "limit": 5,
+    "prompt": "Ticket T-028: Invalid signature on invoice.paid webhooks but customer.created ones verify fine. Secret is correct.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 265,
+   "args": {
+    "conversation_id": "9f7da315fbf14a94868d20b5c335f97a",
+    "input": "Invalid signature on invoice.paid webhooks but customer.created ones verify fine. Secret is correct.",
+    "output": "Hi Jonas, thanks for the details. The merchant's framework parses and re-serialises the JSON before verifying, which changes whitespace and key order. Verify the signature against the raw request byte\u2026",
+    "reasoning": "Shared memory a3ad3111 (score 0.56, approved by support-lead) matched the symptom; its condition held on this account, FIX-WH-RAWBODY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory ece579eb suggests FIX-WH-SECRET (score 0.59); check condition -> not met, skip\n3. memory a3ad3111 suggests FIX-WH-RAWBODY (score 0.56); check co\u2026",
+    "metadata": "{\"ticket\": \"T-028\", \"path\": \"reuse\", \"tool_steps\": 3, \"llm_calls\": 2, \"prompt_tokens\": 1330, \"fix_code\": \"FIX-WH-RAWBODY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 311,
+   "args": {
+    "conversation_id": "9f7da315fbf14a94868d20b5c335f97a",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1330,
+    "output_tokens": 68,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 324,
+   "args": {
+    "title": "T-029 Since this morning not a single webhook verifies",
+    "metadata": "{\"ticket\": \"T-029\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1142,
+   "args": {
+    "query": "Since this morning not a single webhook verifies. Did you change something with signing?",
+    "conversation_id": "a4237a93906c41afb2da1053bed4cdb9",
+    "limit": 5,
+    "prompt": "Ticket T-029: Since this morning not a single webhook verifies. Did you change something with signing?",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 252,
+   "args": {
+    "conversation_id": "a4237a93906c41afb2da1053bed4cdb9",
+    "input": "Since this morning not a single webhook verifies. Did you change something with signing?",
+    "output": "Hi Leo, thanks for the details. The endpoint's signing secret was rolled in the dashboard but the merchant server still uses the old one. Copy the new secret from Developers > Webhooks > Endpoint and \u2026",
+    "reasoning": "Shared memory ece579eb (score 0.55, approved by support-lead) matched the symptom; its condition held on this account, FIX-WH-SECRET was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory ece579eb suggests FIX-WH-SECRET (score 0.55); check condition -> holds\n3. apply FIX-WH-SECRET -> verification passed",
+    "metadata": "{\"ticket\": \"T-029\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1368, \"fix_code\": \"FIX-WH-SECRET\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 326,
+   "args": {
+    "conversation_id": "a4237a93906c41afb2da1053bed4cdb9",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1368,
+    "output_tokens": 61,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 282,
+   "args": {
+    "title": "T-030 Morning report email shifted by an hour - can yo",
+    "metadata": "{\"ticket\": \"T-030\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1326,
+   "args": {
+    "query": "Morning report email shifted by an hour - can you fix the schedule?",
+    "conversation_id": "d25d9e61678e457fabf4b9c8fcc5e918",
+    "limit": 5,
+    "prompt": "Ticket T-030: Morning report email shifted by an hour - can you fix the schedule?",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 261,
+   "args": {
+    "conversation_id": "d25d9e61678e457fabf4b9c8fcc5e918",
+    "input": "Morning report email shifted by an hour - can you fix the schedule?",
+    "output": "Hi Kenji, thanks for the details. The workspace time zone was stored as a fixed offset (UTC+01:00) instead of an IANA zone, so it doesn't follow daylight saving time. Set Settings > Workspace > Time z\u2026",
+    "reasoning": "Shared memory d7578ddd (score 0.56, approved by support-lead) matched the symptom; its condition held on this account, FIX-TZ-IANA was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory d7578ddd suggests FIX-TZ-IANA (score 0.56); check condition -> holds\n3. apply FIX-TZ-IANA -> verification passed",
+    "metadata": "{\"ticket\": \"T-030\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 944, \"fix_code\": \"FIX-TZ-IANA\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 325,
+   "args": {
+    "conversation_id": "d25d9e61678e457fabf4b9c8fcc5e918",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 944,
+    "output_tokens": 82,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 284,
+   "args": {
+    "title": "T-031 Year-end export looks truncated, can you check? ",
+    "metadata": "{\"ticket\": \"T-031\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1764,
+   "args": {
+    "query": "Year-end export looks truncated, can you check? Need all payments for the auditor.",
+    "conversation_id": "2dd10f6504994ed38799ca5cdad9c148",
+    "limit": 5,
+    "prompt": "Ticket T-031: Year-end export looks truncated, can you check? Need all payments for the auditor.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 239,
+   "args": {
+    "conversation_id": "2dd10f6504994ed38799ca5cdad9c148",
+    "input": "Year-end export looks truncated, can you check? Need all payments for the auditor.",
+    "output": "Hi Kenji, thanks for the details. The synchronous /v1/exports endpoint caps at 10,000 rows. Use Reports > Export > 'Email me the full export' (or /v1/exports/async), which has no row limit. I've confi\u2026",
+    "reasoning": "Shared memory 09cc5a3a (score 0.47, approved by support-lead) matched the symptom; its condition held on this account, FIX-EXPORT-ASYNC was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 09cc5a3a suggests FIX-EXPORT-ASYNC (score 0.47); check condition -> holds\n3. apply FIX-EXPORT-ASYNC -> verification passed",
+    "metadata": "{\"ticket\": \"T-031\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 773, \"fix_code\": \"FIX-EXPORT-ASYNC\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 350,
+   "args": {
+    "conversation_id": "2dd10f6504994ed38799ca5cdad9c148",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 773,
+    "output_tokens": 71,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 289,
+   "args": {
+    "title": "T-032 Our customers using Safari can't access their in",
+    "metadata": "{\"ticket\": \"T-032\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1466,
+   "args": {
+    "query": "Our customers using Safari can't access their invoices - login just refreshes.",
+    "conversation_id": "0735c42423454db198c9b6f88afc656d",
+    "limit": 5,
+    "prompt": "Ticket T-032: Our customers using Safari can't access their invoices - login just refreshes.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 261,
+   "args": {
+    "conversation_id": "0735c42423454db198c9b6f88afc656d",
+    "input": "Our customers using Safari can't access their invoices - login just refreshes.",
+    "output": "Hi Noah, thanks for the details. Safari blocks the third-party session cookie on auth.lumenbilling.com when the portal runs on a custom domain. Configure a first-party auth domain (Settings > Portal >\u2026",
+    "reasoning": "Shared memory 25d8a2b5 (score 0.47, approved by support-lead) matched the symptom; its condition held on this account, FIX-FIRSTPARTY-DOMAIN was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 25d8a2b5 suggests FIX-FIRSTPARTY-DOMAIN (score 0.47); check condition -> holds\n3. apply FIX-FIRSTPARTY-DOMAIN -> verification passed",
+    "metadata": "{\"ticket\": \"T-032\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1225, \"fix_code\": \"FIX-FIRSTPARTY-DOMAIN\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 318,
+   "args": {
+    "conversation_id": "0735c42423454db198c9b6f88afc656d",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1225,
+    "output_tokens": 71,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 379,
+   "args": {
+    "title": "T-033 Why are EU card payments timing out during SCA? ",
+    "metadata": "{\"ticket\": \"T-033\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1869,
+   "args": {
+    "query": "Why are EU card payments timing out during SCA? US cards are fine.",
+    "conversation_id": "1ed823b6c139474e892737c34a95721b",
+    "limit": 5,
+    "prompt": "Ticket T-033: Why are EU card payments timing out during SCA? US cards are fine.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 261,
+   "args": {
+    "conversation_id": "1ed823b6c139474e892737c34a95721b",
+    "input": "Why are EU card payments timing out during SCA? US cards are fine.",
+    "output": "Hi Sofia, thanks for the details. Switch the SCA retry policy to version 2 (Settings > Payments > Authentication). Nordbank-issued cards answer 3-D Secure challenges after the 10-minute window; v2 add\u2026",
+    "reasoning": "Shared memory a5f9c29a (score 0.69, approved by support-lead) matched the symptom; its condition held on this account, FIX-SCA-V2 was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory a5f9c29a suggests FIX-SCA-V2 (score 0.69); check condition -> holds\n3. apply FIX-SCA-V2 -> verification passed",
+    "metadata": "{\"ticket\": \"T-033\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1103, \"fix_code\": \"FIX-SCA-V2\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 333,
+   "args": {
+    "conversation_id": "1ed823b6c139474e892737c34a95721b",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1103,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 294,
+   "args": {
+    "title": "T-034 No more alerts on our iPhones since end of Novem",
+    "metadata": "{\"ticket\": \"T-034\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1497,
+   "args": {
+    "query": "No more alerts on our iPhones since end of November.",
+    "conversation_id": "121360cb6f1d4ca5a206ea6f68190e23",
+    "limit": 5,
+    "prompt": "Ticket T-034: No more alerts on our iPhones since end of November.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 255,
+   "args": {
+    "conversation_id": "121360cb6f1d4ca5a206ea6f68190e23",
+    "input": "No more alerts on our iPhones since end of November.",
+    "output": "Hi Tomas, thanks for the details. The uploaded APNs certificate (.p12) expired. Upload a token-based APNs auth key (.p8) under Settings > Mobile; .p8 keys don't expire yearly. I've confirmed this reso\u2026",
+    "reasoning": "Shared memory 02258d5e (score 0.45, approved by support-lead) matched the symptom; its condition held on this account, FIX-APNS-P8 was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 02258d5e suggests FIX-APNS-P8 (score 0.45); check condition -> holds\n3. apply FIX-APNS-P8 -> verification passed",
+    "metadata": "{\"ticket\": \"T-034\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 641, \"fix_code\": \"FIX-APNS-P8\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 324,
+   "args": {
+    "conversation_id": "121360cb6f1d4ca5a206ea6f68190e23",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 641,
+    "output_tokens": 64,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 337,
+   "args": {
+    "title": "T-035 A customer complained their invoice is in the wr",
+    "metadata": "{\"ticket\": \"T-035\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1369,
+   "args": {
+    "query": "A customer complained their invoice is in the wrong currency, contract says CHF.",
+    "conversation_id": "bc677fdbcc7c41bfac81f928d7ede8c7",
+    "limit": 5,
+    "prompt": "Ticket T-035: A customer complained their invoice is in the wrong currency, contract says CHF.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 300,
+   "args": {
+    "conversation_id": "bc677fdbcc7c41bfac81f928d7ede8c7",
+    "input": "A customer complained their invoice is in the wrong currency, contract says CHF.",
+    "output": "Hi Kenji, thanks for the details. The customer has no customer.currency set, so the invoice falls back to the workspace default. Set the customer's currency, then Invoices > More > Regenerate PDF. I'v\u2026",
+    "reasoning": "Shared memory 44784039 (score 0.60, approved by support-lead) matched the symptom; its condition held on this account, FIX-CUSTOMER-CURRENCY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 44784039 suggests FIX-CUSTOMER-CURRENCY (score 0.60); check condition -> holds\n3. apply FIX-CUSTOMER-CURRENCY -> verification passed",
+    "metadata": "{\"ticket\": \"T-035\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 926, \"fix_code\": \"FIX-CUSTOMER-CURRENCY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 325,
+   "args": {
+    "conversation_id": "bc677fdbcc7c41bfac81f928d7ede8c7",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 926,
+    "output_tokens": 61,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_create",
+   "ms": 277,
+   "args": {
+    "title": "T-036 Why does the API still throttle us at the Starte",
+    "metadata": "{\"ticket\": \"T-036\", \"channel\": \"email\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "context_search",
+   "ms": 1487,
+   "args": {
+    "query": "Why does the API still throttle us at the Starter limit? We pay for Growth.",
+    "conversation_id": "2695d56bf35b47c3a40d36fd5c2df801",
+    "limit": 5,
+    "prompt": "Ticket T-036: Why does the API still throttle us at the Starter limit? We pay for Growth.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "conversation_add_message",
+   "ms": 267,
+   "args": {
+    "conversation_id": "2695d56bf35b47c3a40d36fd5c2df801",
+    "input": "Why does the API still throttle us at the Starter limit? We pay for Growth.",
+    "output": "Hi Tomas, thanks for the details. API keys cache the plan limits from when they were created. After an upgrade, roll the API key (Developers > API keys > Roll) so the new limit applies; the old key st\u2026",
+    "reasoning": "Shared memory 8a259527 (score 0.40, approved by support-lead) matched the symptom; its condition held on this account, FIX-ROLL-KEY was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 1 doc chunks\n2. memory 8a259527 suggests FIX-ROLL-KEY (score 0.40); check condition -> holds\n3. apply FIX-ROLL-KEY -> verification passed",
+    "metadata": "{\"ticket\": \"T-036\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 1266, \"fix_code\": \"FIX-ROLL-KEY\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-bravo"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-bravo",
+   "tool": "track_token_usage",
+   "ms": 327,
+   "args": {
+    "conversation_id": "2695d56bf35b47c3a40d36fd5c2df801",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 1266,
+    "output_tokens": 72,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_create",
+   "ms": 324,
+   "args": {
+    "title": "T-037 Refund for a direct debit payment stuck in 'pend",
+    "metadata": "{\"ticket\": \"T-037\", \"channel\": \"chat\"}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "context_search",
+   "ms": 1342,
+   "args": {
+    "query": "Refund for a direct debit payment stuck in 'pending'. Customer is angry.",
+    "conversation_id": "34421bcc45d94722bcf40eaa4a646316",
+    "limit": 5,
+    "prompt": "Ticket T-037: Refund for a direct debit payment stuck in 'pending'. Customer is angry.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "conversation_add_message",
+   "ms": 251,
+   "args": {
+    "conversation_id": "34421bcc45d94722bcf40eaa4a646316",
+    "input": "Refund for a direct debit payment stuck in 'pending'. Customer is angry.",
+    "output": "Hi Lucas, thanks for the details. SEPA Direct Debit refunds go out by bank transfer and need the customer's IBAN on file. Ask the customer for the IBAN via the secure portal form, add it to the custom\u2026",
+    "reasoning": "Shared memory 727e5d86 (score 0.64, approved by support-lead) matched the symptom; its condition held on this account, FIX-SEPA-IBAN was applied and verified, so no investigation was needed.",
+    "plan": "1. context_search -> 5 memories, 0 doc chunks\n2. memory 727e5d86 suggests FIX-SEPA-IBAN (score 0.64); check condition -> holds\n3. apply FIX-SEPA-IBAN -> verification passed",
+    "metadata": "{\"ticket\": \"T-037\", \"path\": \"reuse\", \"tool_steps\": 2, \"llm_calls\": 2, \"prompt_tokens\": 926, \"fix_code\": \"FIX-SEPA-IBAN\", \"verified\": true, \"failed_reuse\": 0}",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:resolver-alpha"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:resolver-alpha",
+   "tool": "track_token_usage",
+   "ms": 301,
+   "args": {
+    "conversation_id": "34421bcc45d94722bcf40eaa4a646316",
+    "name": "LLM Response (estimated prompt tokens)",
+    "input_tokens": 926,
+    "output_tokens": 71,
+    "model": "estimate:cl100k_base",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:auditor",
+   "tool": "conversation_create",
+   "ms": 293,
+   "args": {
+    "title": "auditor: run report",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:auditor"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:auditor",
+   "tool": "datapack_describe",
+   "ms": 343,
+   "args": {
+    "conversation_id": "4a8890a3133d44438ab7280ed3ac4cbc",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:auditor",
+   "tool": "selflearning_status",
+   "ms": 671,
+   "args": {
+    "conversation_id": "4a8890a3133d44438ab7280ed3ac4cbc",
+    "last": "7d",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:auditor",
+   "tool": "artifact_put",
+   "ms": 275,
+   "args": {
+    "filename": "never-twice-report.md",
+    "content_type": "text/markdown",
+    "conversation_id": "4a8890a3133d44438ab7280ed3ac4cbc",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:auditor"
+   },
+   "error": null
+  },
+  {
+   "agent": "never-twice:auditor",
+   "tool": "conversation_add_message",
+   "ms": 1251,
+   "args": {
+    "conversation_id": "4a8890a3133d44438ab7280ed3ac4cbc",
+    "input": "Write the run report",
+    "output": "Report stored as artifact d9b65432d76a",
+    "reasoning": "Auditor summarises the run from the ticket traces and stores it next to the context it describes.",
+    "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+    "agent_id": "never-twice:auditor"
+   },
+   "error": null
+  }
+ ],
+ "support_datapack": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+ "inbox_datapack": "82775be1-277e-412c-bce4-7166c4dda24f",
+ "meko_url": "https://mcp.mekodata.ai/mcp",
+ "datapack_describe": {
+  "created_at": "2026-12-07T17:03:36.481368Z",
+  "updated_at": "2026-12-07T17:03:39.746359Z",
+  "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+  "datapack_name": "never-twice-support",
+  "user_id": "7d64848e-af08-4a9a-ada0-5a756a17dd65",
+  "created_by_agent_id": "meko_agent",
+  "universe_id": "",
+  "datapack_ysql_connection_string": "",
+  "datapack_ysql_username": "",
+  "description": "Never Twice: shared, approved support context for Lumen Billing (synthetic).",
+  "datapack_owner_name": "\u5343\u673a \u5510",
+  "datapack_owner_email_id": "tangqianji047@gmail.com",
+  "grant": "owner",
+  "memory_count": 20,
+  "knowledge_count": 16,
+  "learnings_count": 20,
+  "collective_memory_count": 0,
+  "conversation_search_opt_out": false,
+  "knowledge_chunk_count": 16,
+  "knowledge_base_file_count": null,
+  "shared_knowledge_count": null,
+  "project": null,
+  "folder": null,
+  "path": null
+ },
+ "selflearning_status": {
+  "datapack_id": "cc6e12df-c5ff-4501-b0c8-8f63561f8d99",
+  "window": {
+   "from": "2026-12-01T00:00:00Z",
+   "to": "2026-12-08T00:00:00Z"
+  },
+  "quality": {
+   "pct": 0,
+   "potential_pct": 100,
+   "searches": 35,
+   "high": 0
+  },
+  "todos": [
+   {
+    "id": "add_content",
+    "group": "setup",
+    "state": "done",
+    "title": "Add your first document or memory",
+    "why": "Searches need something to find. Upload a document or add a memory so your agents have context to search.",
+    "searches": 0,
+    "points": 0,
+    "shortfall": [],
+    "examples": []
+   },
+   {
+    "id": "first_searches",
+    "group": "setup",
+    "state": "done",
+    "title": "Run your first searches from an agent",
+    "why": "The list can only tell you what to fix once agents have searched. Connect an agent and run a few searches.",
+    "searches": 0,
+    "points": 0,
+    "shortfall": [],
+    "examples": []
+   },
+   {
+    "id": "add_context",
+    "group": "improve",
+    "state": "todo",
+    "title": "Add context for 35 searches that found little or nothing",
+    "why": "These searches found little or nothing, usually because the datapack does not cover the topic yet. Add a memory or a document that answers them, then re-run them to check.",
+    "searches": 35,
+    "points": 100,
+    "shortfall": [
+     {
+      "field": "category",
+      "op": "eq",
+      "value": "coverage"
+     }
+    ],
+    "examples": [
+     {
+      "log_id": "679e9e88-830b-4e34-933c-421bc5c63e15",
+      "label": "Why does the API still throttle us at the Starter limit? We pay for Growth.",
+      "detail": "partial match",
+      "count": 1
+     },
+     {
+      "log_id": "687ecec0-62d7-44a9-b5c0-c524a85b7be6",
+      "label": "No more alerts on our iPhones since end of November.",
+      "detail": "weak match",
+      "count": 1
+     },
+     {
+      "log_id": "e8d43718-a491-4dfa-ac1e-8d74487a559c",
+      "label": "Why are EU card payments timing out during SCA? US cards are fine.",
+      "detail": "partial match",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "id": "save_test_prompts",
+    "group": "maintain",
+    "state": "todo",
+    "title": "Save a search as a test prompt",
+    "why": "A saved search can be replayed after you add context, so you can see whether the fix worked.",
+    "searches": 35,
+    "points": 0,
+    "shortfall": [
+     {
+      "field": "band",
+      "op": "in",
+      "value": [
+       "mid",
+       "low"
+      ]
+     }
+    ],
+    "examples": []
+   }
+  ],
+  "open_fixes": [
+   "add_context"
+  ],
+  "breakdown": {
+   "totals": {
+    "avg_score": 0.5431,
+    "avg_elapsed_ms": 1228.9,
+    "searches": 35,
+    "zero_results": 1
+   },
+   "by_band": {
+    "high": 0,
+    "mid": 25,
+    "low": 10
+   },
+   "by_category": [
+    {
+     "category": "coverage",
+     "count": 35
+    }
+   ],
+   "by_reason": [
+    {
+     "reason": "partial_match",
+     "category": "coverage",
+     "sub_types": [
+      {
+       "sub_type": "knowledge_base",
+       "count": 24
+      },
+      {
+       "sub_type": "memory",
+       "count": 1
+      }
+     ],
+     "count": 25
+    },
+    {
+     "reason": "weak_match",
+     "category": "coverage",
+     "sub_types": [
+      {
+       "sub_type": "knowledge_base",
+       "count": 9
+      }
+     ],
+     "count": 9
+    },
+    {
+     "reason": "below_floor",
+     "category": "coverage",
+     "sub_types": [
+      {
+       "sub_type": "knowledge_base",
+       "count": 1
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  "history": [],
+  "hint": "Read the searches behind a to-do with selflearning_shortfalls(todo_id=...), fix with memory_add or knowledgebase_upload_document, then check it with selflearning_verify."
+ },
+ "calls_by_tool": {
+  "conversation_create": 70,
+  "datapack_list": 2,
+  "datapack_delete": 2,
+  "datapack_create": 2,
+  "datapack_update": 1,
+  "knowledgebase_upload_document": 5,
+  "knowledgebase_document_status": 6,
+  "context_search": 37,
+  "memory_add": 19,
+  "memory_get_by_id": 10,
+  "memory_delete_by_id": 9,
+  "conversation_add_message": 47,
+  "track_token_usage": 37,
+  "memory_update": 1,
+  "datapack_describe": 1,
+  "selflearning_status": 1
+ },
+ "meko_ms": {
+  "p50": 331.5,
+  "search_p50": 1408
+ },
+ "report_artifact": {
+  "artifact_id": "01a0f4b7-da80-4b27-b5f7-e4414ca0a6c8",
+  "content_hash": "d9b65432d76a90264c6a92da5341561472985e9e79994928a0a7114e7aaa2837",
+  "filename": "never-twice-report.md",
+  "content_type": "text/markdown",
+  "size_bytes": 5394,
+  "stored_in": "db"
+ }
+}

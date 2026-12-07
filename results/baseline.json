@@ -1,0 +1,938 @@
+{
+ "mode": "baseline",
+ "finished_at": "2026-12-07 16:57:57 UTC",
+ "summary": {
+  "all": {
+   "tickets": 37,
+   "tool_steps": 197,
+   "llm_calls": 197,
+   "prompt_tokens": 842265,
+   "tokens_per_ticket": 22764,
+   "steps_per_ticket": 5.32,
+   "escalations": 3,
+   "verified": 37,
+   "reused": 0,
+   "failed_reuse": 0,
+   "rejected_candidates": 0
+  },
+  "first_time": {
+   "tickets": 10,
+   "tool_steps": 54,
+   "llm_calls": 54,
+   "prompt_tokens": 234466,
+   "tokens_per_ticket": 23447,
+   "steps_per_ticket": 5.4,
+   "escalations": 1,
+   "verified": 10,
+   "reused": 0,
+   "failed_reuse": 0,
+   "rejected_candidates": 0
+  },
+  "repeat": {
+   "tickets": 27,
+   "tool_steps": 143,
+   "llm_calls": 143,
+   "prompt_tokens": 607799,
+   "tokens_per_ticket": 22511,
+   "steps_per_ticket": 5.3,
+   "escalations": 2,
+   "verified": 27,
+   "reused": 0,
+   "failed_reuse": 0,
+   "rejected_candidates": 0
+  }
+ },
+ "tickets": [
+  {
+   "ticket": "T-001",
+   "issue": "sca_timeout",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27007,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SCA-V2"
+  },
+  {
+   "ticket": "T-002",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 19396,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-WH-SECRET"
+  },
+  {
+   "ticket": "T-003",
+   "issue": "export_row_limit",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12433,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-EXPORT-ASYNC"
+  },
+  {
+   "ticket": "T-004",
+   "issue": "sca_timeout",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27077,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SCA-V2"
+  },
+  {
+   "ticket": "T-005",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 26938,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN"
+  },
+  {
+   "ticket": "T-006",
+   "issue": "invoice_currency",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12392,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-CUSTOMER-CURRENCY"
+  },
+  {
+   "ticket": "T-007",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 19300,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-WH-SECRET"
+  },
+  {
+   "ticket": "T-008",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12533,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-ROLL-KEY"
+  },
+  {
+   "ticket": "T-009",
+   "issue": "export_row_limit",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12499,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-EXPORT-ASYNC"
+  },
+  {
+   "ticket": "T-010",
+   "issue": "sca_timeout",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27090,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SCA-V2"
+  },
+  {
+   "ticket": "T-011",
+   "issue": "apns_expired",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 18936,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-APNS-P8"
+  },
+  {
+   "ticket": "T-012",
+   "issue": "dst_report_hour",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "escalate",
+   "tool_steps": 9,
+   "llm_calls": 9,
+   "prompt_tokens": 58536,
+   "failed_reuse": 0,
+   "escalated": true,
+   "verified": true,
+   "fix_code": "FIX-TZ-IANA"
+  },
+  {
+   "ticket": "T-013",
+   "issue": "webhook_raw_body",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27453,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-WH-RAWBODY"
+  },
+  {
+   "ticket": "T-014",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 26754,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN"
+  },
+  {
+   "ticket": "T-015",
+   "issue": "invoice_currency",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12390,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-CUSTOMER-CURRENCY"
+  },
+  {
+   "ticket": "T-016",
+   "issue": "sepa_refund_iban",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 18842,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SEPA-IBAN"
+  },
+  {
+   "ticket": "T-017",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12498,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-ROLL-KEY"
+  },
+  {
+   "ticket": "T-018",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 19625,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-WH-SECRET"
+  },
+  {
+   "ticket": "T-019",
+   "issue": "dst_report_hour",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "escalate",
+   "tool_steps": 9,
+   "llm_calls": 9,
+   "prompt_tokens": 58558,
+   "failed_reuse": 0,
+   "escalated": true,
+   "verified": true,
+   "fix_code": "FIX-TZ-IANA"
+  },
+  {
+   "ticket": "T-020",
+   "issue": "export_row_limit",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12709,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-EXPORT-ASYNC"
+  },
+  {
+   "ticket": "T-021",
+   "issue": "webhook_raw_body",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27219,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-WH-RAWBODY"
+  },
+  {
+   "ticket": "T-022",
+   "issue": "sca_timeout",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27094,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SCA-V2"
+  },
+  {
+   "ticket": "T-023",
+   "issue": "apns_expired",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 18893,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-APNS-P8"
+  },
+  {
+   "ticket": "T-024",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27008,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN"
+  },
+  {
+   "ticket": "T-025",
+   "issue": "invoice_currency",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12317,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-CUSTOMER-CURRENCY"
+  },
+  {
+   "ticket": "T-026",
+   "issue": "sepa_refund_iban",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 18996,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SEPA-IBAN"
+  },
+  {
+   "ticket": "T-027",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12629,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-ROLL-KEY"
+  },
+  {
+   "ticket": "T-028",
+   "issue": "webhook_raw_body",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27773,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-WH-RAWBODY"
+  },
+  {
+   "ticket": "T-029",
+   "issue": "webhook_secret_rotated",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 19449,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-WH-SECRET"
+  },
+  {
+   "ticket": "T-030",
+   "issue": "dst_report_hour",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "escalate",
+   "tool_steps": 9,
+   "llm_calls": 9,
+   "prompt_tokens": 58370,
+   "failed_reuse": 0,
+   "escalated": true,
+   "verified": true,
+   "fix_code": "FIX-TZ-IANA"
+  },
+  {
+   "ticket": "T-031",
+   "issue": "export_row_limit",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12595,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-EXPORT-ASYNC"
+  },
+  {
+   "ticket": "T-032",
+   "issue": "safari_sso_loop",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 26972,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-FIRSTPARTY-DOMAIN"
+  },
+  {
+   "ticket": "T-033",
+   "issue": "sca_timeout",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 6,
+   "llm_calls": 6,
+   "prompt_tokens": 27157,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SCA-V2"
+  },
+  {
+   "ticket": "T-034",
+   "issue": "apns_expired",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 18819,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-APNS-P8"
+  },
+  {
+   "ticket": "T-035",
+   "issue": "invoice_currency",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12337,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-CUSTOMER-CURRENCY"
+  },
+  {
+   "ticket": "T-036",
+   "issue": "rate_limit_old_key",
+   "agent": "resolver-bravo",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 4,
+   "llm_calls": 4,
+   "prompt_tokens": 12607,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-ROLL-KEY"
+  },
+  {
+   "ticket": "T-037",
+   "issue": "sepa_refund_iban",
+   "agent": "resolver-alpha",
+   "mode": "baseline",
+   "path": "investigate",
+   "tool_steps": 5,
+   "llm_calls": 5,
+   "prompt_tokens": 19064,
+   "failed_reuse": 0,
+   "escalated": false,
+   "verified": true,
+   "fix_code": "FIX-SEPA-IBAN"
+  }
+ ],
+ "events": [
+  {
+   "t": 1796662676.85,
+   "who": "triage",
+   "what": "T-001 (chat) -> resolver-alpha: \"Since yesterday a lot of our European customers can't pay. The card at\""
+  },
+  {
+   "t": 1796662676.87,
+   "who": "resolver-alpha",
+   "what": "T-001 investigated from scratch: 6 steps, 27,007 prompt tokens"
+  },
+  {
+   "t": 1796662676.87,
+   "who": "triage",
+   "what": "T-002 (email) -> resolver-bravo: \"All our webhooks started failing with invalid signature this morning. \""
+  },
+  {
+   "t": 1796662676.88,
+   "who": "resolver-bravo",
+   "what": "T-002 investigated from scratch: 5 steps, 19,396 prompt tokens"
+  },
+  {
+   "t": 1796662676.88,
+   "who": "triage",
+   "what": "T-003 (chat) -> resolver-alpha: \"Our CSV export of last year's invoices stops at exactly 10,000 rows. W\""
+  },
+  {
+   "t": 1796662676.88,
+   "who": "resolver-alpha",
+   "what": "T-003 investigated from scratch: 4 steps, 12,433 prompt tokens"
+  },
+  {
+   "t": 1796662676.88,
+   "who": "triage",
+   "what": "T-004 (email) -> resolver-bravo: \"Renewals from Danish and Swedish customers keep failing at the 3-D Sec\""
+  },
+  {
+   "t": 1796662676.89,
+   "who": "resolver-bravo",
+   "what": "T-004 investigated from scratch: 6 steps, 27,077 prompt tokens"
+  },
+  {
+   "t": 1796662676.89,
+   "who": "triage",
+   "what": "T-005 (chat) -> resolver-alpha: \"Customers on iPhone can't log into our billing portal, it keeps sendin\""
+  },
+  {
+   "t": 1796662676.9,
+   "who": "resolver-alpha",
+   "what": "T-005 investigated from scratch: 6 steps, 26,938 prompt tokens"
+  },
+  {
+   "t": 1796662676.9,
+   "who": "triage",
+   "what": "T-006 (email) -> resolver-bravo: \"Our German customer received an invoice in dollars instead of euros.\""
+  },
+  {
+   "t": 1796662676.9,
+   "who": "resolver-bravo",
+   "what": "T-006 investigated from scratch: 4 steps, 12,392 prompt tokens"
+  },
+  {
+   "t": 1796662676.9,
+   "who": "triage",
+   "what": "T-007 (chat) -> resolver-alpha: \"Webhook endpoint returns 400 for every event since about 9am, signatur\""
+  },
+  {
+   "t": 1796662676.91,
+   "who": "resolver-alpha",
+   "what": "T-007 investigated from scratch: 5 steps, 19,300 prompt tokens"
+  },
+  {
+   "t": 1796662676.91,
+   "who": "triage",
+   "what": "T-008 (email) -> resolver-bravo: \"We upgraded to Growth last week but still get 429 Too Many Requests at\""
+  },
+  {
+   "t": 1796662676.91,
+   "who": "resolver-bravo",
+   "what": "T-008 investigated from scratch: 4 steps, 12,533 prompt tokens"
+  },
+  {
+   "t": 1796662676.91,
+   "who": "triage",
+   "what": "T-009 (chat) -> resolver-alpha: \"The transactions export is missing everything after mid-March, the fil\""
+  },
+  {
+   "t": 1796662676.91,
+   "who": "resolver-alpha",
+   "what": "T-009 investigated from scratch: 4 steps, 12,499 prompt tokens"
+  },
+  {
+   "t": 1796662676.91,
+   "who": "triage",
+   "what": "T-010 (email) -> resolver-bravo: \"Our EU subscribers say the bank verification popup takes forever and t\""
+  },
+  {
+   "t": 1796662676.92,
+   "who": "resolver-bravo",
+   "what": "T-010 investigated from scratch: 6 steps, 27,090 prompt tokens"
+  },
+  {
+   "t": 1796662676.92,
+   "who": "triage",
+   "what": "T-011 (chat) -> resolver-alpha: \"Our team stopped getting push notifications on iPhone from the merchan\""
+  },
+  {
+   "t": 1796662676.93,
+   "who": "resolver-alpha",
+   "what": "T-011 investigated from scratch: 5 steps, 18,936 prompt tokens"
+  },
+  {
+   "t": 1796662676.93,
+   "who": "triage",
+   "what": "T-012 (email) -> resolver-bravo: \"Our daily revenue report used to arrive at 8:00, now it comes at 9:00.\""
+  },
+  {
+   "t": 1796662676.94,
+   "who": "resolver-bravo",
+   "what": "T-012 investigated from scratch: 9 steps, 58,536 prompt tokens (escalated to lead)"
+  },
+  {
+   "t": 1796662676.94,
+   "who": "triage",
+   "what": "T-013 (chat) -> resolver-alpha: \"Some webhooks fail signature verification, others pass. Small ping eve\""
+  },
+  {
+   "t": 1796662676.95,
+   "who": "resolver-alpha",
+   "what": "T-013 investigated from scratch: 6 steps, 27,453 prompt tokens"
+  },
+  {
+   "t": 1796662676.95,
+   "who": "triage",
+   "what": "T-014 (email) -> resolver-bravo: \"Portal login loops forever in Safari. Chrome works.\""
+  },
+  {
+   "t": 1796662676.96,
+   "who": "resolver-bravo",
+   "what": "T-014 investigated from scratch: 6 steps, 26,754 prompt tokens"
+  },
+  {
+   "t": 1796662676.96,
+   "who": "triage",
+   "what": "T-015 (chat) -> resolver-alpha: \"Invoice PDF shows USD but this customer pays in GBP.\""
+  },
+  {
+   "t": 1796662676.96,
+   "who": "resolver-alpha",
+   "what": "T-015 investigated from scratch: 4 steps, 12,390 prompt tokens"
+  },
+  {
+   "t": 1796662676.96,
+   "who": "triage",
+   "what": "T-016 (email) -> resolver-bravo: \"A refund to a customer who paid by SEPA has been pending for 9 days.\""
+  },
+  {
+   "t": 1796662676.97,
+   "who": "resolver-bravo",
+   "what": "T-016 investigated from scratch: 5 steps, 18,842 prompt tokens"
+  },
+  {
+   "t": 1796662676.97,
+   "who": "triage",
+   "what": "T-017 (chat) -> resolver-alpha: \"Getting rate limited way below 100 rps after our plan upgrade.\""
+  },
+  {
+   "t": 1796662676.97,
+   "who": "resolver-alpha",
+   "what": "T-017 investigated from scratch: 4 steps, 12,498 prompt tokens"
+  },
+  {
+   "t": 1796662676.97,
+   "who": "triage",
+   "what": "T-018 (email) -> resolver-bravo: \"Our server rejects every Lumen webhook now: 'No signatures found match\""
+  },
+  {
+   "t": 1796662676.98,
+   "who": "resolver-bravo",
+   "what": "T-018 investigated from scratch: 5 steps, 19,625 prompt tokens"
+  },
+  {
+   "t": 1796662676.98,
+   "who": "triage",
+   "what": "T-019 (chat) -> resolver-alpha: \"The scheduled weekly report is one hour late ever since the clocks cha\""
+  },
+  {
+   "t": 1796662677.0,
+   "who": "resolver-alpha",
+   "what": "T-019 investigated from scratch: 9 steps, 58,558 prompt tokens (escalated to lead)"
+  },
+  {
+   "t": 1796662677.0,
+   "who": "triage",
+   "what": "T-020 (email) -> resolver-bravo: \"Exported customers list only has 10000 lines, we have 23k customers.\""
+  },
+  {
+   "t": 1796662677.0,
+   "who": "resolver-bravo",
+   "what": "T-020 investigated from scratch: 4 steps, 12,709 prompt tokens"
+  },
+  {
+   "t": 1796662677.0,
+   "who": "triage",
+   "what": "T-021 (chat) -> resolver-alpha: \"Webhook signatures fail intermittently for us - we haven't rotated any\""
+  },
+  {
+   "t": 1796662677.01,
+   "who": "resolver-alpha",
+   "what": "T-021 investigated from scratch: 6 steps, 27,219 prompt tokens"
+  },
+  {
+   "t": 1796662677.01,
+   "who": "triage",
+   "what": "T-022 (email) -> resolver-bravo: \"Checkout failing for some cards from the Nordics - error authenticatio\""
+  },
+  {
+   "t": 1796662677.02,
+   "who": "resolver-bravo",
+   "what": "T-022 investigated from scratch: 6 steps, 27,094 prompt tokens"
+  },
+  {
+   "t": 1796662677.02,
+   "who": "triage",
+   "what": "T-023 (chat) -> resolver-alpha: \"iOS app notifications for failed payments stopped a few days ago, Andr\""
+  },
+  {
+   "t": 1796662677.02,
+   "who": "resolver-alpha",
+   "what": "T-023 investigated from scratch: 5 steps, 18,893 prompt tokens"
+  },
+  {
+   "t": 1796662677.02,
+   "who": "triage",
+   "what": "T-024 (email) -> resolver-bravo: \"Mac users stuck in a redirect loop on billing.ourdomain.com when they \""
+  },
+  {
+   "t": 1796662677.03,
+   "who": "resolver-bravo",
+   "what": "T-024 investigated from scratch: 6 steps, 27,008 prompt tokens"
+  },
+  {
+   "t": 1796662677.03,
+   "who": "triage",
+   "what": "T-025 (chat) -> resolver-alpha: \"Wrong currency on the invoice for one of our French clients, it should\""
+  },
+  {
+   "t": 1796662677.03,
+   "who": "resolver-alpha",
+   "what": "T-025 investigated from scratch: 4 steps, 12,317 prompt tokens"
+  },
+  {
+   "t": 1796662677.03,
+   "who": "triage",
+   "what": "T-026 (email) -> resolver-bravo: \"SEPA refund still not received by the customer after two weeks, status\""
+  },
+  {
+   "t": 1796662677.04,
+   "who": "resolver-bravo",
+   "what": "T-026 investigated from scratch: 5 steps, 18,996 prompt tokens"
+  },
+  {
+   "t": 1796662677.04,
+   "who": "triage",
+   "what": "T-027 (chat) -> resolver-alpha: \"429 errors on our sync job even though we're on the bigger plan now.\""
+  },
+  {
+   "t": 1796662677.04,
+   "who": "resolver-alpha",
+   "what": "T-027 investigated from scratch: 4 steps, 12,629 prompt tokens"
+  },
+  {
+   "t": 1796662677.04,
+   "who": "triage",
+   "what": "T-028 (email) -> resolver-bravo: \"Invalid signature on invoice.paid webhooks but customer.created ones v\""
+  },
+  {
+   "t": 1796662677.05,
+   "who": "resolver-bravo",
+   "what": "T-028 investigated from scratch: 6 steps, 27,773 prompt tokens"
+  },
+  {
+   "t": 1796662677.05,
+   "who": "triage",
+   "what": "T-029 (chat) -> resolver-alpha: \"Since this morning not a single webhook verifies. Did you change somet\""
+  },
+  {
+   "t": 1796662677.06,
+   "who": "resolver-alpha",
+   "what": "T-029 investigated from scratch: 5 steps, 19,449 prompt tokens"
+  },
+  {
+   "t": 1796662677.06,
+   "who": "triage",
+   "what": "T-030 (email) -> resolver-bravo: \"Morning report email shifted by an hour - can you fix the schedule?\""
+  },
+  {
+   "t": 1796662677.08,
+   "who": "resolver-bravo",
+   "what": "T-030 investigated from scratch: 9 steps, 58,370 prompt tokens (escalated to lead)"
+  },
+  {
+   "t": 1796662677.08,
+   "who": "triage",
+   "what": "T-031 (chat) -> resolver-alpha: \"Year-end export looks truncated, can you check? Need all payments for \""
+  },
+  {
+   "t": 1796662677.08,
+   "who": "resolver-alpha",
+   "what": "T-031 investigated from scratch: 4 steps, 12,595 prompt tokens"
+  },
+  {
+   "t": 1796662677.08,
+   "who": "triage",
+   "what": "T-032 (email) -> resolver-bravo: \"Our customers using Safari can't access their invoices - login just re\""
+  },
+  {
+   "t": 1796662677.09,
+   "who": "resolver-bravo",
+   "what": "T-032 investigated from scratch: 6 steps, 26,972 prompt tokens"
+  },
+  {
+   "t": 1796662677.09,
+   "who": "triage",
+   "what": "T-033 (chat) -> resolver-alpha: \"Why are EU card payments timing out during SCA? US cards are fine.\""
+  },
+  {
+   "t": 1796662677.1,
+   "who": "resolver-alpha",
+   "what": "T-033 investigated from scratch: 6 steps, 27,157 prompt tokens"
+  },
+  {
+   "t": 1796662677.1,
+   "who": "triage",
+   "what": "T-034 (email) -> resolver-bravo: \"No more alerts on our iPhones since end of November.\""
+  },
+  {
+   "t": 1796662677.1,
+   "who": "resolver-bravo",
+   "what": "T-034 investigated from scratch: 5 steps, 18,819 prompt tokens"
+  },
+  {
+   "t": 1796662677.1,
+   "who": "triage",
+   "what": "T-035 (chat) -> resolver-alpha: \"A customer complained their invoice is in the wrong currency, contract\""
+  },
+  {
+   "t": 1796662677.1,
+   "who": "resolver-alpha",
+   "what": "T-035 investigated from scratch: 4 steps, 12,337 prompt tokens"
+  },
+  {
+   "t": 1796662677.1,
+   "who": "triage",
+   "what": "T-036 (email) -> resolver-bravo: \"Why does the API still throttle us at the Starter limit? We pay for Gr\""
+  },
+  {
+   "t": 1796662677.11,
+   "who": "resolver-bravo",
+   "what": "T-036 investigated from scratch: 4 steps, 12,607 prompt tokens"
+  },
+  {
+   "t": 1796662677.11,
+   "who": "triage",
+   "what": "T-037 (chat) -> resolver-alpha: \"Refund for a direct debit payment stuck in 'pending'. Customer is angr\""
+  },
+  {
+   "t": 1796662677.11,
+   "who": "resolver-alpha",
+   "what": "T-037 investigated from scratch: 5 steps, 19,064 prompt tokens"
+  }
+ ],
+ "meko_calls": []
+}
